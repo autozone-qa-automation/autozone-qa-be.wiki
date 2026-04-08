@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<h2>Daniel Ramírez Domínguez A01567295</h2>
+<h2>Frameworks y librerias</h2>
 </head>
 <body>
 
