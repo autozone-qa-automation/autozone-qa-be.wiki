@@ -1,1 +1,3 @@
-2026
+| Framework | Lenguaje | Pros | Contras | Selección | Justificación |
+|-----------|----------|------|---------|-----------|---------------|
+|           |          |      |         |           |               |
