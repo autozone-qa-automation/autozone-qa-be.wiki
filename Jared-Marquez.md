@@ -1,4 +1,4 @@
-
+<h2>Frontend</h2>
 <table>
     <thead>
         <tr>
@@ -15,33 +15,91 @@
     <tbody>
         <tr>
             <td>React</td>
-            <td>React Native</td>
+            <td>Next.js</td>
             <td>JavaScript</td>
-            <td>Desarrollo de apps móviles multiplataforma</td>
-            <td>Multiplataforma, gran comunidad, desarrollo rápido</td>
-            <td>Rendimiento menor que nativo</td>
+            <td>Aplicaciones web modernas</td>
+            <td>Rápido, SEO, gran comunidad</td>
+            <td>Configuración compleja</td>
             <td>Sí</td>
-            <td>Ideal para apps sociales por rapidez y compatibilidad</td>
+            <td>Ideal para aplicaciones web modernas y escalables</td>
         </tr>
         <tr>
-            <td>Flutter SDK</td>
-            <td>Flutter</td>
-            <td>Dart</td>
-            <td>Apps móviles con UI moderna</td>
-            <td>Alto rendimiento, interfaces atractivas</td>
-            <td>No es popular</td>
+            <td>React</td>
+            <td>React</td>
+            <td>JavaScript</td>
+            <td>Interfaces dinámicas SPA</td>
+            <td>Reusable, popular</td>
+            <td>Necesita librerías extra</td>
             <td>Sí</td>
-            <td>Perfecto para apps visuales y dinámicas</td>
+            <td>Muy flexible para distintos tipos de proyectos</td>
+        </tr>
+        <tr>
+            <td>Vue</td>
+            <td>Vue.js</td>
+            <td>JavaScript</td>
+            <td>Interfaces web progresivas</td>
+            <td>Fácil de aprender, ligero</td>
+            <td>Menor mercado laboral</td>
+            <td>Sí</td>
+            <td>Perfecto para proyectos medianos</td>
+        </tr>
+        <tr>
+            <td>Angular</td>
+            <td>Angular</td>
+            <td>TypeScript</td>
+            <td>Aplicaciones empresariales</td>
+            <td>Estructurado, completo</td>
+            <td>Complejo</td>
+            <td>Sí</td>
+            <td>Ideal para proyectos grandes y robustos</td>
+        </tr>
+        <tr>
+            <td>Svelte</td>
+            <td>SvelteKit</td>
+            <td>JavaScript</td>
+            <td>Apps web rápidas</td>
+            <td>Muy rápido, menos código</td>
+            <td>Comunidad pequeña</td>
+            <td>Sí</td>
+            <td>Excelente rendimiento moderno</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>Backend</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Librería</th>
+            <th>Framework</th>
+            <th>Lenguaje</th>
+            <th>Finalidad</th>
+            <th>Pros</th>
+            <th>Contras</th>
+            <th>Selección</th>
+            <th>Justificación</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Node.js</td>
+            <td>Express</td>
+            <td>JavaScript</td>
+            <td>APIs y servidores web</td>
+            <td>Ligero, rápido, popular</td>
+            <td>Poca estructura</td>
+            <td>Sí</td>
+            <td>Ideal para aplicaciones rápidas y escalables</td>
         </tr>
         <tr>
             <td>Django ORM</td>
             <td>Django</td>
             <td>Python</td>
-            <td>Backend web y APIs</td>
+            <td>Backend web completo</td>
             <td>Seguro, rápido desarrollo</td>
-            <td>No enfocado en frontend</td>
-            <td>No</td>
-            <td>Mejor como backend complementario</td>
+            <td>Menos flexible</td>
+            <td>Sí</td>
+            <td>Excelente para proyectos seguros y rápidos</td>
         </tr>
         <tr>
             <td>Spring Core</td>
@@ -49,19 +107,29 @@
             <td>Java</td>
             <td>Aplicaciones empresariales</td>
             <td>Escalable, robusto</td>
-            <td>Complejo de aprender</td>
+            <td>Complejo</td>
             <td>Sí</td>
-            <td>Ideal para sistemas financieros o grandes</td>
+            <td>Ideal para sistemas grandes</td>
         </tr>
         <tr>
-            <td>Angular</td>
-            <td>Ionic</td>
-            <td>JavaScript</td>
-            <td>Apps híbridas móviles/web</td>
-            <td>Fácil, basado en web</td>
-            <td>Menor rendimiento</td>
+            <td>Laravel</td>
+            <td>Laravel</td>
+            <td>PHP</td>
+            <td>Desarrollo web backend</td>
+            <td>Fácil, elegante</td>
+            <td>Menos rendimiento</td>
             <td>No</td>
-            <td>Útil para prototipos simples</td>
+            <td>Bueno para proyectos pequeños y medianos</td>
+        </tr>
+        <tr>
+            <td>ASP.NET</td>
+            <td>.NET Core</td>
+            <td>C#</td>
+            <td>Aplicaciones web y APIs</td>
+            <td>Alto rendimiento, seguro</td>
+            <td>Dependencia de ecosistema Microsoft</td>
+            <td>Sí</td>
+            <td>Ideal para soluciones empresariales</td>
         </tr>
     </tbody>
 </table>
