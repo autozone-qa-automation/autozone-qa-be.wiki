@@ -1,19 +1,19 @@
 # Backend
 
-| Librería | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación |
-|----------------|----------|----------|-----------|------|---------|-----------|--------------|
-| PyTest | Python | Independiente | Testing unitario y funcional | Sintaxis simple, muy flexible | Requiere estructura inicial | Sí | Ideal para backend en Flask, limpio y escalable |
-| unittest | Python | Estándar Python | Testing unitario | Viene incluido en Python | Más verbose que pytest | No | Menos práctico comparado con pytest |
-| SuperTest | JavaScript | Node.js / Express | Testing de APIs | Fácil integración con Express | Limitado a Node | Opcional | Útil si backend es Node, no aplica en Flask |
-| Postman (Newman) | Multi | API Testing | Testing de endpoints | Fácil de usar, automatizable | No es código puro | Sí | Excelente para pruebas rápidas de APIs REST |
-| Mocha + Chai | JavaScript | Node.js | Testing backend | Flexible y modular | Configuración manual | No | Más complejo que alternativas modernas |
+| Librería | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación para una aplicación |
+|---|---|---|---|---|---|---|---|
+| Express | JavaScript / TypeScript | Express.js | Creación de APIs REST y lógica del servidor de forma rápida y flexible | Ligero, simple, gran comunidad, rápido de desarrollar, ideal para MVPs | Menos estructura nativa, requiere organizar manualmente arquitectura y buenas prácticas | Sí | Es ideal para una aplicación que necesita desarrollo ágil, APIs sencillas y buena integración con frontend en JavaScript. |
+| Spring | Java | Spring Boot | Desarrollo de aplicaciones backend empresariales, seguras y escalables | Muy robusto, excelente para aplicaciones grandes, seguridad integrada, alta escalabilidad | Más complejo, configuración más extensa, curva de aprendizaje mayor | No | Es excelente para sistemas empresariales complejos, pero puede ser demasiado pesado para aplicaciones pequeñas o medianas. |
+| Flask | Python | Flask | Desarrollo de APIs y aplicaciones web ligeras y personalizables | Muy flexible, fácil de aprender, minimalista, ideal para proyectos pequeños y medianos | No incluye muchas herramientas por defecto, requiere configurar más cosas manualmente | Sí | Es ideal para aplicaciones donde se busca simplicidad, control total del backend y rápida integración con servicios o bases de datos. |
+| FastAPI | Python | FastAPI | Construcción de APIs modernas, rápidas y bien documentadas | Alto rendimiento, documentación automática, tipado claro, fácil de usar | Comunidad más pequeña que frameworks más antiguos, menos herramientas integradas | Sí | Es ideal para aplicaciones centradas en APIs modernas, microservicios o integraciones con modelos de datos y servicios externos. |
+| NestJS | TypeScript | NestJS | Desarrollo de backends modulares y escalables con arquitectura sólida | Muy estructurado, usa TypeScript, fácil de mantener en proyectos grandes, inspirado en Angular | Más complejo que Express, algo más de curva de aprendizaje | Sí | Es una excelente opción cuando se quiere mantener el ecosistema JavaScript/TypeScript en todo el proyecto y tener mejor organización. |
+| Laravel | PHP | Laravel | Creación de aplicaciones web y APIs de forma rápida con herramientas integradas | Desarrollo ágil, sintaxis elegante, ORM integrado, autenticación sencilla | Depende de PHP, menos usado en algunos entornos modernos de JS/Python | No | Es una buena opción para desarrollo rápido, pero no siempre encaja si el stack principal del proyecto está en JavaScript o Python. |
 
 # Frontend
 
-| Librería | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación |
-|----------------|----------|----------|-----------|------|---------|-----------|--------------|
-| Jest | JavaScript | Node.js | Testing unitario | Fácil de usar, rápido, integrado con React | No cubre UI real | Sí | Es estándar en React y permite pruebas rápidas y aisladas |
-| React Testing Library | JavaScript | React | Testing de componentes UI | Simula comportamiento real del usuario | Curva de aprendizaje inicial | Sí | Permite pruebas centradas en UX y buenas prácticas |
-| Cypress | JavaScript | Independiente | Testing end-to-end (E2E) | UI interactiva, debugging sencillo | Más lento que unit tests | Sí | Ideal para probar flujos completos del usuario |
-| Playwright | JavaScript / TypeScript | Node.js | Testing E2E cross-browser | Soporta múltiples navegadores, muy potente | Más complejo de configurar | Opcional | Alternativa robusta a Cypress con mayor cobertura |
-| Selenium | Java / Python / JS | WebDriver | Testing E2E | Muy completo y estándar en la industria | Configuración compleja, lento | No | Exceso para apps modernas con React |
+| Librería | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación para una aplicación |
+|---|---|---|---|---|---|---|---|
+| React | JavaScript / TypeScript | Next.js | Construcción de interfaces de usuario dinámicas y reutilizables | Basado en componentes, gran comunidad, reutilización de código, alto rendimiento con Virtual DOM | Requiere configuración adicional en algunos casos, curva de aprendizaje en manejo de estado | Sí | Es una excelente opción para aplicaciones modernas porque permite crear interfaces escalables, rápidas y mantenibles. |
+| Vue | JavaScript / TypeScript | Nuxt.js | Desarrollo de interfaces web interactivas y aplicaciones SPA/SSR | Fácil de aprender, sintaxis clara, buena documentación, integración sencilla | Menor demanda en el mercado comparado con React, ecosistema un poco más reducido | No | Es buena alternativa para proyectos medianos, pero React suele ser más conveniente por su adopción y ecosistema. |
+| Angular | TypeScript | Angular | Desarrollo de aplicaciones web robustas y empresariales | Framework completo, estructura sólida, inyección de dependencias, ideal para proyectos grandes | Curva de aprendizaje alta, más pesado y complejo para proyectos pequeños | No | Es útil para sistemas empresariales grandes, pero puede ser excesivo si se busca rapidez y flexibilidad en el desarrollo. |
+| Svelte | JavaScript / TypeScript | SvelteKit | Creación de interfaces reactivas con bajo peso y buen rendimiento | Muy rápido, menos código, compilación eficiente, simplicidad | Comunidad más pequeña, menos herramientas y soporte que React o Angular | No | Puede ser atractivo por rendimiento, pero no siempre es la mejor opción si se busca soporte amplio y facilidad para contratar desarrolladores. |
