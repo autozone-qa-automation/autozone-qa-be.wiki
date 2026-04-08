@@ -16,3 +16,12 @@
 | **Vue.js** | JavaScript / TypeScript | Vue.js | Documentación excepcional, curva de aprendizaje suave y sistema de reactividad intuitivo. | Menor presencia en grandes corporaciones de occidente; ecosistema de plugins algo fragmentado. | No | No se elige debido a que su ecosistema y adopción corporativa en occidente son menores comparados con React, lo que puede limitar la disponibilidad de recursos y soporte a largo plazo. |
 | **Svelte** | JavaScript / TypeScript | SvelteKit | Rendimiento superior en tiempo de ejecución, código conciso y gestión de estado nativa. | Comunidad y ecosistema de librerías de terceros significativamente menores; no es un estándar de industria. | No | A pesar de su sintaxis limpia, la falta de un ecosistema de librerías maduro y su estatus de "no estándar" representan un riesgo innecesario para los objetivos actuales del proyecto. |
 | **SolidJS** | JavaScript / TypeScript (TSX) | SolidJS | Reactividad de grano fino, sintaxis familiar (similar a React) y el mejor rendimiento en benchmarks actuales. | Ecosistema aún en crecimiento; requiere entendimiento profundo de señales para evitar errores. | No | Su rendimiento extremo no se justifica frente a la complejidad de gestionar señales y la inmadurez de su ecosistema en comparación con soluciones más consolidadas. |
+
+# Librerías
+| Librería | Lenguaje | Framework | Finalidad |
+| :--- | :--- | :--- | :--- |
+| **ShadCN/UI** | TypeScript / Tailwind | React (Next.js) | Proporcionar componentes de UI accesibles y altamente personalizables. Permite control total sobre el diseño al integrar el código directamente en el proyecto. |
+| **TanStack Query** | TypeScript / JS | React | Gestión avanzada del estado del servidor. Automatiza el almacenamiento en caché, la sincronización y la actualización de datos provenientes de APIs. |
+| **Angular Material** | TypeScript | Angular | Implementación oficial de componentes basados en Material Design. Garantiza coherencia visual y accesibilidad nativa en aplicaciones de nivel empresarial. |
+| **NgRx** | TypeScript | Angular | Gestión de estado global reactivo basado en el patrón Redux. Crucial para mantener flujos de datos predecibles en aplicaciones de gran escala. |
+| **RxJS** | TypeScript | Angular | Manejo de programación asíncrona mediante flujos de datos (Observables). Actúa como el motor interno para la gestión de eventos y peticiones HTTP. |
