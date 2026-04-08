@@ -1,4 +1,4 @@
-<h2>🎨 Frontend</h2>
+<h2>Frontend</h2>
 
 <table border="1" cellpadding="8" cellspacing="0">
   <thead>
@@ -69,7 +69,7 @@
 
 <br>
 
-<h2>⚙️ Backend</h2>
+<h2>Backend</h2>
 
 <table border="1" cellpadding="8" cellspacing="0">
   <thead>
