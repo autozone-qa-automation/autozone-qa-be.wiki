@@ -1,0 +1,26 @@
+|= Framework |= Lenguaje |= Pros |= Contras |= Selección |= Justificación |
+| Spring Boot | Java | Alta escalabilidad, robusto, gran comunidad, integración con herramientas | Curva de aprendizaje alta, configuración compleja | Sí | Ideal para aplicaciones empresariales seguras y escalables |
+| Express.js | JavaScript (Node.js) | Ligero, rápido, fácil de aprender, mismo lenguaje que frontend | Poco estructurado, puede desordenarse | No | No ideal para proyectos grandes sin buena arquitectura |
+| Django | Python | Seguridad integrada, desarrollo rápido, ORM incluido | Menos flexible, más pesado | No | Bueno para rapidez pero menos control |
+| Laravel | PHP | Sintaxis elegante, rápido desarrollo, buena documentación | Menor rendimiento | No | Mejor para proyectos medianos |
+
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
