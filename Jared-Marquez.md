@@ -44,7 +44,7 @@
             <td>Perfecto para proyectos medianos</td>
         </tr>
         <tr>
-            <td>Angular</td>
+            <td>RxJS</td>
             <td>Angular</td>
             <td>TypeScript</td>
             <td>Aplicaciones empresariales</td>
@@ -54,14 +54,14 @@
             <td>Ideal para proyectos grandes y robustos</td>
         </tr>
         <tr>
-            <td>Svelte</td>
-            <td>SvelteKit</td>
-            <td>JavaScript</td>
-            <td>Apps web rápidas</td>
-            <td>Muy rápido, menos código</td>
-            <td>Comunidad pequeña</td>
+            <td>Flutter SDK</td>
+            <td>Flutter</td>
+            <td>Dart</td>
+            <td>Apps móviles multiplataforma</td>
+            <td>Alto rendimiento, UI atractiva</td>
+            <td>No es web puro</td>
             <td>Sí</td>
-            <td>Excelente rendimiento moderno</td>
+            <td>Ideal para desarrollo frontend móvil moderno</td>
         </tr>
     </tbody>
 </table>
@@ -102,7 +102,7 @@
             <td>Excelente para proyectos seguros y rápidos</td>
         </tr>
         <tr>
-            <td>Spring Core</td>
+            <td>Spring</td>
             <td>Spring Boot</td>
             <td>Java</td>
             <td>Aplicaciones empresariales</td>
@@ -112,7 +112,7 @@
             <td>Ideal para sistemas grandes</td>
         </tr>
         <tr>
-            <td>Laravel</td>
+            <td>Eloquent ORM</td>
             <td>Laravel</td>
             <td>PHP</td>
             <td>Desarrollo web backend</td>
@@ -122,7 +122,7 @@
             <td>Bueno para proyectos pequeños y medianos</td>
         </tr>
         <tr>
-            <td>ASP.NET</td>
+            <td>.NET</td>
             <td>.NET Core</td>
             <td>C#</td>
             <td>Aplicaciones web y APIs</td>
