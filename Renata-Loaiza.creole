@@ -3,11 +3,12 @@
 | Next.js | JavaScript | React | SSR y optimización | Mejor rendimiento, SEO | Curva de aprendizaje | Sí | Optimiza la app |
 | Axios | JavaScript | React | Peticiones HTTP | Fácil uso, promesas | Dependencia externa | Sí | Comunicación con backend |
 | Material UI | JavaScript | React | Componentes UI | Diseño profesional | Personalización limitada | Sí | Mejora la interfaz |
-| Redux | JavaScript | React | Manejo de estado | Control centralizado | Complejo | No | No necesario |
-| React Router | JavaScript | React | Navegación | Fácil de usar | Configuración extra | Sí | Manejo de rutas |
-| Formik | JavaScript | React | Formularios | Validación sencilla | Puede ser pesado | No | Alternativas más simples |
 | Tailwind CSS | CSS | Cualquiera | Estilos | Flexible, rápido | Clases largas | Sí | Diseño responsivo |
-
+| Hibernate | Java | Spring Boot | ORM (mapear BD) | Reduce código SQL | Curva de aprendizaje | Sí | Facilita acceso a datos |
+| Spring Security | Java | Spring Boot | Seguridad | Autenticación robusta | Configuración compleja | Sí | Protege la aplicación |
+| JWT (JSON Web Token) | Java | Spring Boot | Autenticación | Stateless, seguro | Manejo de expiración | Sí | Manejo de sesiones |
+| Lombok | Java | Spring Boot | Reducir código boilerplate | Menos getters/setters | Dependencia adicional | Sí | Código más limpio |
+| ModelMapper | Java | Spring Boot | Mapear DTOs | Simplifica conversiones | Puede ser confuso | No | Opcional en proyectos pequeños |
 
  
 
