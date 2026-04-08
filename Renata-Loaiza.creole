@@ -1,5 +1,14 @@
 |= Librería |= Lenguaje |= Framework |= Finalidad |= Pros |= Contras |= Selección |= Justificación |
-
+| Axios | JavaScript | React / Angular / Vue | Peticiones HTTP | Fácil uso, promesas | Dependencia externa | Sí | Comunicación con backend |
+| Angular Material | TypeScript | Angular | Componentes UI | Integración nativa, diseño consistente | Menos flexible | Sí | UI rápida en Angular |
+| Vue Router | JavaScript | Vue.js | Navegación | Ligero, fácil integración | Solo para Vue | Sí | Manejo de rutas |
+| Solid Router | JavaScript | SolidJS | Navegación | Muy rápido | Ecosistema pequeño | No | Framework menos usado |
+| Flutter Material | Dart | Flutter | Componentes UI | Multiplataforma, buen diseño | No es web puro | No | Enfocado más a mobile |
+| Django REST Framework | Python | Django | Crear APIs REST | Rápido, seguro | Menos flexible | Sí | Backend robusto |
+| Express Middleware | JavaScript | Express.js | Manejo de peticiones | Ligero, flexible | Poco estructurado | Sí | Base del backend Node |
+| Spring Data JPA | Java | Spring Boot | Acceso a base de datos | Reduce código SQL | Complejo | Sí | Persistencia eficiente |
+| Flask Extensions | Python | Flask | Extender funcionalidades | Muy flexible | Configuración manual | No | Requiere más trabajo |
+| NestJS Modules | TypeScript | NestJS | Estructura backend | Escalable, organizado | Curva de aprendizaje | Sí | Arquitectura sólida |
 
  
 
