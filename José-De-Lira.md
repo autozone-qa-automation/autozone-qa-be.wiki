@@ -2,41 +2,7 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Selección Tecnológica</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            padding: 20px;
-        }
-        h1, h2 {
-            margin-top: 30px;
-        }
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            margin-bottom: 30px;
-        }
-        th, td {
-            border: 1px solid #ccc;
-            padding: 10px;
-            text-align: left;
-        }
-        th {
-            background-color: #f4f4f4;
-        }
-        .yes {
-            color: green;
-            font-weight: bold;
-        }
-        .no {
-            color: red;
-            font-weight: bold;
-        }
-        .optional {
-            color: orange;
-            font-weight: bold;
-        }
-    </style>
+    
 </head>
 <body>
 
