@@ -2,7 +2,7 @@
 
 ## Frontend
 
-| Lenguaje     | Librería / Framework | Finalidad                          | Pros                                                                 | Contras                                                             | Selección | Justificación                                                                 |
+| Lenguaje     | Librería  | Finalidad                          | Pros                                                                 | Contras                                                             | Selección | Justificación                                                                 |
 |--------------|----------------------|------------------------------------|----------------------------------------------------------------------|----------------------------------------------------------------------|------------|--------------------------------------------------------------------------------|
 | JavaScript   | React                | Construcción de interfaces dinámicas | Alta comunidad, reutilización de componentes, Virtual DOM eficiente | Curva de aprendizaje, requiere librerías adicionales                | Sí         | Permite crear UI escalables y modernas, ideal para aplicaciones interactivas |
 | TypeScript   | Angular              | Desarrollo de SPA completas        | Estructura sólida, todo incluido, mantenible                        | Complejo, pesado para proyectos pequeños                            | No         | Sobredimensionado para proyectos medianos o pequeños                         |
