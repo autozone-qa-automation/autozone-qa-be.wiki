@@ -31,7 +31,7 @@
       <td>Consumo de APIs</td>
       <td>Fácil uso, basado en promesas</td>
       <td>Manejo manual de errores</td>
-      <td>✅ Sí</td>
+      <td>no</td>
       <td>Necesario para comunicación con backend</td>
     </tr>
     <tr>
@@ -41,7 +41,7 @@
       <td>Componentes visuales</td>
       <td>Desarrollo rápido, diseño consistente</td>
       <td>Personalización limitada</td>
-      <td>✅ Sí</td>
+      <td>no</td>
       <td>Permite crear dashboards y tablas rápidamente</td>
     </tr>
     <tr>
