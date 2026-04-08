@@ -5,7 +5,7 @@
 |---|---|---|---|---|---|---|---|
 | NestJS | TypeScript | Node.js | API principal | Modular, escalable, mantenible | Mayor curva que Express | Sí | Conviene para un sistema con varias entidades y crecimiento por módulos |
 | Express.js | JavaScript / TypeScript | Node.js | API REST ligera | Simple, flexible | Puede desordenarse en proyectos medianos | No | Sirve para prototipos, pero aquí se requiere más estructura |
-| Spring Boot | Java | Spring | Servicios robustos | Sólido, seguro, maduro | Más pesado para este alcance | No | Excede las necesidades del reto |
+| Spring Boot | Java | Spring | Servicios robustos | Sólido, seguro, maduro | Más pesado para este alcance | Sí | Excede las necesidades del reto |
 | Django | Python | Django | Backend con herramientas integradas | Desarrollo rápido | Menor alineación con stack TypeScript | No | Se busca consistencia tecnológica |
 | Prisma | TypeScript | ORM | Base de datos y relaciones | Tipado fuerte, claridad | Depende de Node/TS | Sí | Facilita modelar releases, servicios, features y test cases |
 | JWT + bcrypt | TypeScript / JavaScript | Seguridad | Autenticación y contraseñas | Estándar, práctico | Requiere buena configuración | Sí | El sistema necesita acceso autenticado |
