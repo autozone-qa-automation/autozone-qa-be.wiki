@@ -2,7 +2,7 @@
   <thead>
     <tr>
       <th>Framework</th>
-      <th>Librería(s) Clave</th>
+      <th>Librería</th>
       <th>Lenguaje</th>
       <th>Finalidad</th>
       <th>Pros</th>
