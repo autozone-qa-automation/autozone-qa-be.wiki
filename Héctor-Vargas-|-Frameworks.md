@@ -1,4 +1,4 @@
-# Frameworks (Frontend)
+# Frameworks (Backend)
 
 | Framework | Lenguaje | Pros | Contras | Selección | Justificación |
 | :--- | :--- | :--- | :--- | :---: | :--- |
@@ -18,10 +18,11 @@
 | **SolidJS** | JavaScript / TypeScript (TSX) | SolidJS | Reactividad de grano fino, sintaxis familiar (similar a React) y el mejor rendimiento en benchmarks actuales. | Ecosistema aún en crecimiento; requiere entendimiento profundo de señales para evitar errores. | No | Su rendimiento extremo no se justifica frente a la complejidad de gestionar señales y la inmadurez de su ecosistema en comparación con soluciones más consolidadas. |
 
 # Librerías
-| Librería | Lenguaje | Framework | Finalidad |
-| :--- | :--- | :--- | :--- |
-| **ShadCN/UI** | TypeScript / Tailwind | React (Next.js) | Proporcionar componentes de UI accesibles y altamente personalizables. Permite control total sobre el diseño al integrar el código directamente en el proyecto. |
-| **TanStack Query** | TypeScript / JS | React | Gestión avanzada del estado del servidor. Automatiza el almacenamiento en caché, la sincronización y la actualización de datos provenientes de APIs. |
-| **Angular Material** | TypeScript | Angular | Implementación oficial de componentes basados en Material Design. Garantiza coherencia visual y accesibilidad nativa en aplicaciones de nivel empresarial. |
-| **NgRx** | TypeScript | Angular | Gestión de estado global reactivo basado en el patrón Redux. Crucial para mantener flujos de datos predecibles en aplicaciones de gran escala. |
-| **RxJS** | TypeScript | Angular | Manejo de programación asíncrona mediante flujos de datos (Observables). Actúa como el motor interno para la gestión de eventos y peticiones HTTP. |
+
+| Librería | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :--- |
+| **ShadCN/UI** | TypeScript / Tailwind | React (Next.js) | Componentes de UI accesibles y personalizables con control total del código fuente. | Propiedad total del código, diseño moderno y optimización del bundle. | Dependencia estricta de Tailwind; mantenimiento manual de componentes. | **Sí** | Es apto para personalización sin sacrificar rendimiento o accesibilidad, dado que se requiriese algo personalizado en el proyecto |
+| **TanStack Query** | TypeScript / JS | React | Gestión avanzada del estado del servidor y sincronización de APIs. | Elimina boilerplate de fetching; gestión automática de caché y estados de carga. | Curva de aprendizaje en invalidación de caché; añade una dependencia externa. | **Sí** | Herramienta crítica para garantizar una experiencia de usuario fluida y reducir la complejidad del manejo de datos relevantes al prouecto |
+| **Angular Material** | TypeScript | Angular | Implementación oficial de componentes basados en Material Design. | Soporte oficial, alta confiabilidad y cumplimiento estricto de accesibilidad. | Rigidez estética; personalización compleja fuera de los lineamientos de Material. | **Sí** | Garantiza velocidad de desarrollo y coherencia visual en herramientas internas y corporativas. |
+| **NgRx** | TypeScript | Angular | Gestión de estado global reactivo basado en el patrón Redux. | Flujos de datos predecibles, herramientas de depuración robustas y alta escalabilidad. | Alta verbosidad (mucho boilerplate); curva de aprendizaje pronunciada. | **No** | Aunque tiene buena relación con Angular, es excesivo para los propósitos del proyecto. |
+| **RxJS** | TypeScript | Angular | Manejo de programación asíncrona mediante flujos de datos (Observables). | Potencia extrema para manejar eventos complejos y flujos de datos en tiempo real. | Alta complejidad conceptual; riesgo de fugas de memoria si no se gestionan suscripciones. | *Noí* | Si bien resulta útil para flujos de Angular, es igualmente excesivo para los propósitos del proyecto. |
