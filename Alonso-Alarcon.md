@@ -1,7 +1,10 @@
-| Librería | Framework | Finalidad | Lenguaje | Pros | Contras | Selección | Justificación |
-|----------|-----------|-----------|----------|------|---------|-----------|---------------|
-|     asdasdd     |           |           |          |      |         |           |               |
-|          |           |           |          |      |         |           |               |
-|          |           |           |          |      |         |           |               |
-|          |           |           |          |      |         |           |               |
-|          |           |           |          |      |         |           |               |
+| Librería / Herramienta | Framework   | Finalidad            | Lenguaje   | Pros                                             | Contras                                          | Selección | Justificación                                                                 |
+|------------------------|-------------|----------------------|------------|--------------------------------------------------|--------------------------------------------------|-----------|-------------------------------------------------------------------------------|
+| React                  | —           | Frontend UI          | JavaScript | Gran comunidad, componentes reutilizables        | Curva de aprendizaje con hooks y estado          | ✅        | Base del frontend, permite construir interfaces dinámicas y escalables        |
+| Vite                   | —           | Bundler / Dev server | JavaScript | Extremadamente rápido, ideal para React          | Menos maduro que Webpack en configs complejas    | ✅        | Reemplaza Create React App, mejora el tiempo de desarrollo significativamente |
+| Axios                  | —           | Peticiones HTTP      | JavaScript | Simple, interceptores, compatible con React      | Requiere manejo manual de errores                | ✅        | Maneja la comunicación entre el frontend React y la API de Spring Boot        |
+| Spring Boot            | Spring      | Backend / API REST   | Java       | Robusto, escalable, muy usado en empresas        | Configuración inicial compleja                   | ✅        | Provee la API REST que consume el frontend, robusto y bien documentado        |
+| JPA / Hibernate        | Spring      | ORM (acceso a datos) | Java       | Mapeo automático BD-objeto, reduce SQL manual    | Consultas complejas pueden ser difíciles         | ✅        | Simplifica el acceso a MySQL sin escribir SQL manual en Spring Boot           |
+| H2                     | —           | BD para testing      | Java       | Ideal para pruebas, sin instalación              | No apta para producción                          | ✅        | Permite correr pruebas sin depender de MySQL, agiliza el desarrollo local     |
+| MySQL                  | —           | Base de datos        | SQL        | Estable, ampliamente soportado, fácil de usar    | Menos flexible que PostgreSQL en algunos casos   | ✅        | Base de datos principal en producción, compatible nativamente con Spring/JPA  |
+| Node.js + Express      | Express     | Backend / API REST   | JavaScript | Rápido de montar, mismo lenguaje que el frontend | Menos estructurado sin disciplina                | ❌        | Se descarta porque Spring Boot ya cubre el backend de forma más robusta       |
