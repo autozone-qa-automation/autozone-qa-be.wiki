@@ -1,6 +1,6 @@
 # Backend
 
-| Librería / Tool | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación |
+| Librería | Lenguaje | Framework | Finalidad | Pros | Contras | Selección | Justificación |
 |----------------|----------|----------|-----------|------|---------|-----------|--------------|
 | PyTest | Python | Independiente | Testing unitario y funcional | Sintaxis simple, muy flexible | Requiere estructura inicial | Sí | Ideal para backend en Flask, limpio y escalable |
 | unittest | Python | Estándar Python | Testing unitario | Viene incluido en Python | Más verbose que pytest | No | Menos práctico comparado con pytest |
