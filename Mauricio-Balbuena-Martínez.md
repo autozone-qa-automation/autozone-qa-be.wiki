@@ -64,7 +64,8 @@
 
 <br><br>
 
-**FRAMEWORKS PARA BACKEND**
+
+<b>FRAMEWORKS PARA BACKEND</b>
 <table border="1">
   <tr>
     <th>Framework</th>
@@ -82,43 +83,42 @@
     <td>Facilita mucho la configuración y arranque del proyecto</td>
     <td>Puede ser pesado si no se controla</td>
     <td>✔</td>
-    <td>Esta seria la base de toda la creación del backend</td>
+    <td>Base principal para construir todo el backend del sistema</td>
   </tr>
   <tr>
-    <td>Spring MVC</td>
-    <td>Java</td>
+    <td>Django</td>
+    <td>Python</td>
     <td>Alta</td>
-    <td>Permite organizar bien los endpoints y controladores</td>
-    <td>Requiere buena estructura</td>
+    <td>Incluye muchas herramientas listas como autenticación y panel admin</td>
+    <td>Puede ser rígido para proyectos muy personalizados</td>
     <td></td>
-    <td>Para manejar las APIs REST del sistema</td>
+    <td>Buena opción para desarrollar rápido con todo integrado</td>
   </tr>
   <tr>
-    <td>Spring Data</td>
-    <td>Java</td>
+    <td>Express.js</td>
+    <td>JavaScript</td>
+    <td>Media</td>
+    <td>Ligero y flexible para crear APIs rápidamente</td>
+    <td>Hay que configurar muchas cosas manualmente</td>
+    <td></td>
+    <td>Ideal si se busca algo sencillo y rápido en Node.js</td>
+  </tr>
+  <tr>
+    <td>FastAPI</td>
+    <td>Python</td>
     <td>Alta</td>
-    <td>Hace más fácil trabajar con la base de datos</td>
-    <td>A veces oculta lo que pasa por debajo</td>
+    <td>Muy rápido y moderno, con soporte automático para documentación</td>
+    <td>Menor comunidad que otros frameworks más antiguos</td>
     <td></td>
-    <td>Para manejar la persistencia de datos</td>
+    <td>Perfecto para APIs modernas con buen rendimiento</td>
   </tr>
   <tr>
-    <td>Spring Security</td>
-    <td>Java</td>
-    <td>Media</td>
-    <td>Maneja login, roles y permisos</td>
-    <td>Configurarlo puede ser complicado</td>
+    <td>Laravel</td>
+    <td>PHP</td>
+    <td>Alta</td>
+    <td>Fácil de usar y con muchas herramientas integradas</td>
+    <td>Puede ser más lento que opciones más ligeras</td>
     <td></td>
-    <td>Para proteger la aplicación</td>
-  </tr>
-  <tr>
-    <td>Spring Cloud</td>
-    <td>Java</td>
-    <td>Media</td>
-    <td>Ayuda si se quiere escalar a microservicios</td>
-    <td>Puede ser demasiado para algo simple</td>
-    <td></td>
-    <td>Pensando en crecimiento futuro del sistema</td>
+    <td>Muy útil para desarrollo web completo de forma rápida</td>
   </tr>
 </table>
-
