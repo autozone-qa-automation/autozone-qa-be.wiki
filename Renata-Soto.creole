@@ -1,0 +1,18 @@
+= Backend =
+
+|= Framework |= Lenguaje |= Librería compatible |= Pros |= Contras |= Selección |= Justificación |
+| Flask | Python | SQLAlchemy | Desarrollo rápido. Muchas librerías disponibles. | Puede ser más lento que otros lenguajes. No es ideal para sistemas con muchísimos usuarios. | Sí | Es una buena opción para desarrollar APIs y sistemas de gestión como el de Releases, Features y Test Cases. |
+| Express.js | JavaScript | Archiver | Puede usar el mismo lenguaje que el frontend. Bueno para APIs. | Manejo de errores puede ser complejo. | Sí | Permite crear APIs rápidas para conectar el frontend con la base de datos y generar archivos descargables. |
+| Spring Boot | Java | Swagger | Robusto y escalable. Muy usado en empresas grandes. | Desarrollo más lento. Configuración más compleja. | No | Es muy usado en sistemas empresariales como los de grandes compañías. |
+| ASP.NET Core | C# | JWT | Muy rápido. Buen rendimiento en aplicaciones empresariales. | Mayor consumo de memoria. Configuración inicial más pesada. | No | Es una buena opción para sistemas web grandes y bien estructurados. |
+| Gin | Go | JWT | Muy rápido. Usa pocos recursos. Maneja bien muchos usuarios al mismo tiempo. | Menos herramientas que otros lenguajes. | No | Es útil para sistemas que necesitan alto rendimiento y velocidad. |
+
+
+= Frontend =
+
+|= Framework |= Lenguaje |= Librería compatible |= Pros |= Contras |= Selección |= Justificación |
+| React | JavaScript | Axios / Formik | Componentes reutilizables. Muy popular. | Necesita librerías adicionales. | Sí | Perfecto para construir interfaces dinámicas con filtros, dashboards y tablas para visualizar releases y test cases. |
+| Angular | TypeScript | Axios | Tipado fuerte. Arquitectura organizada. Bueno para aplicaciones grandes. | Más complejo de aprender. Más código que React. | No | Ideal para aplicaciones empresariales grandes con muchas entidades y lógica. |
+| Vue.js | JavaScript | Axios | Ligero. Sintaxis clara. Fácil de aprender. | Menos popular que React. | No | Muy bueno para interfaces limpias y dashboards de reportes. |
+| Flutter | Dart | Dio | Interfaces rápidas. Permite desarrollo web y móvil. | Aplicaciones pueden ser pesadas. Menos usado para web empresarial. | No | Puede servir si el sistema necesita versión web y móvil. |
+| Svelte | JavaScript | Axios | Código simple. Muy rápido. | Menos herramientas y comunidad más pequeña. | No | Permite crear interfaces rápidas y ligeras. |
