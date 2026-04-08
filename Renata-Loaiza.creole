@@ -4,6 +4,22 @@
 | Django | Python | Seguridad integrada, desarrollo rápido, ORM incluido | Menos flexible, más pesado | No | Bueno para rapidez pero menos control |
 | Laravel | PHP | Sintaxis elegante, rápido desarrollo, buena documentación | Menor rendimiento | No | Mejor para proyectos medianos |
 
+|= Framework |= Lenguaje |= Pros |= Contras |= Selección |= Justificación |
+| React | JavaScript | Componentes reutilizables, gran ecosistema, flexible | Requiere librerías extra | Sí | Ideal para interfaces modernas |
+| Angular | TypeScript | Muy completo, estructura sólida | Complejo, pesado | No | Demasiado para proyectos simples |
+| Vue.js | JavaScript | Fácil de aprender, ligero | Comunidad más pequeña | No | Menos soporte empresarial |
+| Svelte | JavaScript | Muy rápido, menos código | Ecosistema pequeño | No | Aún no maduro |
+
+|= Librería |= Lenguaje |= Framework |= Finalidad |= Pros |= Contras |= Selección |= Justificación |
+| React | JavaScript | Next.js | Construcción de UI | Reutilizable, eficiente | Requiere configuración | Sí | Base del frontend |
+| Next.js | JavaScript | React | SSR y optimización | Mejor rendimiento, SEO | Curva de aprendizaje | Sí | Optimiza la app |
+| Axios | JavaScript | React | Peticiones HTTP | Fácil uso, promesas | Dependencia externa | Sí | Comunicación con backend |
+| Material UI | JavaScript | React | Componentes UI | Diseño profesional | Personalización limitada | Sí | Mejora la interfaz |
+| Redux | JavaScript | React | Manejo de estado | Control centralizado | Complejo | No | No necesario |
+| React Router | JavaScript | React | Navegación | Fácil de usar | Configuración extra | Sí | Manejo de rutas |
+| Formik | JavaScript | React | Formularios | Validación sencilla | Puede ser pesado | No | Alternativas más simples |
+| Tailwind CSS | CSS | Cualquiera | Estilos | Flexible, rápido | Clases largas | Sí | Diseño responsivo |
+
 
  
 
