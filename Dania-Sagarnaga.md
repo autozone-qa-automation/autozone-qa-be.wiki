@@ -18,7 +18,7 @@
 | Angular | TypeScript | Angular | Desarrollo de aplicaciones web robustas y empresariales | Framework completo, estructura sólida, inyección de dependencias, ideal para proyectos grandes | Curva de aprendizaje alta, más pesado y complejo para proyectos pequeños | No | Es útil para sistemas empresariales grandes, pero puede ser excesivo si se busca rapidez y flexibilidad en el desarrollo. |
 | Svelte | JavaScript / TypeScript | SvelteKit | Creación de interfaces reactivas con bajo peso y buen rendimiento | Muy rápido, menos código, compilación eficiente, simplicidad | Comunidad más pequeña, menos herramientas y soporte que React o Angular | No | Puede ser atractivo por rendimiento, pero no siempre es la mejor opción si se busca soporte amplio y facilidad para contratar desarrolladores. |
 
-#Librerías 
+# Librerías 
 
 | Librería | Lenguaje | Framework compatible | Finalidad | Pros | Contras | Selección | Justificación para una aplicación |
 |---|---|---|---|---|---|---|---|
