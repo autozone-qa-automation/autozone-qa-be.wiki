@@ -1,3 +1,1 @@
-| Framework | Lenguaje | Pros | Contras | Selección | Justificación |
-|-----------|----------|------|---------|-----------|---------------|
-|           |          |      |         |           |               |
+AZ Automation project wiki
