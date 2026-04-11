@@ -23,10 +23,10 @@ Bootstrap      | Diseño responsive rápido (CSS framework)      | CSS / HTML   
 
 # Librerias.
 
-Librería        | Lenguajes compatibles                 | Uso principal                                           | Utilidad en el proyecto
-----------------|----------------------------------------|---------------------------------------------------------|---------------------------------------------------------
-Axios           | JavaScript (React, Angular, Next.js)   | Cliente HTTP para consumir APIs                         | Permite la comunicación entre frontend y backend (peticiones REST)
-Redux Toolkit   | JavaScript (React, Next.js)            | Manejo de estado global                                 | Facilita la gestión de datos complejos en la aplicación
-RxJS            | TypeScript (Angular)                   | Programación reactiva                                   | Manejo eficiente de eventos y datos asíncronos
-Formik          | JavaScript (React, Next.js)            | Manejo de formularios                                  | Simplifica validación y control de formularios complejos
-Chart.js        | JavaScript (React, Angular, Next.js)   | Visualización de datos                                  | Permite mostrar reportes, estadísticas y dashboards
+Librería        | Lenguajes compatibles                 | Uso principal                                           | Pros                                      | Contras                                   | Utilidad en el proyecto
+----------------|----------------------------------------|---------------------------------------------------------|-------------------------------------------|--------------------------------------------|---------------------------------------------------------
+Axios           | JavaScript (React, Angular, Next.js)   | Cliente HTTP para consumir APIs                         | Fácil de usar, promesas, amplia adopción  | No maneja estado ni cache por sí solo      | Permite la comunicación entre frontend y backend (peticiones REST)
+Redux Toolkit   | JavaScript (React, Next.js)            | Manejo de estado global                                 | Simplifica Redux, escalable, organizado   | Puede ser innecesario en apps pequeñas     | Facilita la gestión de datos complejos en la aplicación
+RxJS            | TypeScript (Angular)                   | Programación reactiva                                   | Potente para asincronía y eventos         | Curva de aprendizaje alta                  | Manejo eficiente de eventos y datos asíncronos
+Formik          | JavaScript (React, Next.js)            | Manejo de formularios                                  | Simplifica validación y control           | Puede ser redundante con otras soluciones  | Simplifica validación y control de formularios complejos
+Chart.js        | JavaScript (React, Angular, Next.js)   | Visualización de datos                                  | Fácil de integrar, buena documentación    | Limitado para gráficos muy complejos       | Permite mostrar reportes, estadísticas y dashboards
