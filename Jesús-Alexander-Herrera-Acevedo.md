@@ -1,3 +1,4 @@
+# Backend
 Framework      | Finalidad                                      | Lenguaje   | Pros                                      | Contras                                   | Selección | Justificación                                      |
 |----------------|-----------------------------------------------|------------|-------------------------------------------|--------------------------------------------|-----------|---------------------------------------------------|
 | Express.js     | Crear APIs REST y apps web ligeras            | JavaScript | Ligero, rápido, gran ecosistema           | Poca estructura                            | No        |  Su falta de estructura hace que no sea lo ideal para un proyecto de esta escala |
@@ -8,7 +9,7 @@ Framework      | Finalidad                                      | Lenguaje   | P
 | ASP.NET Core   | Aplicaciones web modernas y APIs              | C#         | Alto rendimiento, multiplataforma         | Requiere conocimiento de .NET              | Sí       | Altísimo rendimiento, permite una arquitectura limpia y escalable y es ideal para APIs grandes.
 
 
-
+# FrontEnd
 
 Framework      | Finalidad                                      | Lenguaje        | Pros                                      | Contras                                   | Selección | Justificación
 ---------------|-----------------------------------------------|-----------------|-------------------------------------------|--------------------------------------------|-----------|--------------
@@ -18,3 +19,14 @@ Vue.js         | Interfaces progresivas y fáciles de integrar  | JavaScript    
 Svelte         | Interfaces reactivas sin virtual DOM          | JavaScript      | Muy rápido, menos código                   | Ecosistema pequeño                         | No        | No recomendable puesto a que solo sirve para ecosistemas pequeños.
 Next.js        | Aplicaciones React con SSR y full-stack       | JavaScript      | SEO, rendimiento, renderizado híbrido      | Más complejo que React puro                | Sí        | Es como react pero aun más potente.
 Bootstrap      | Diseño responsive rápido (CSS framework)      | CSS / HTML      | Fácil, rápido para UI básica               | Diseño genérico, poca personalización      | No        | Sirve como complemento, pero no como la base, después de todo css/html son más un sistema de etiquetado.
+
+
+# Librerias.
+
+Librería        | Lenguajes compatibles                 | Uso principal                                           | Utilidad en el proyecto
+----------------|----------------------------------------|---------------------------------------------------------|---------------------------------------------------------
+Axios           | JavaScript (React, Angular, Next.js)   | Cliente HTTP para consumir APIs                         | Permite la comunicación entre frontend y backend (peticiones REST)
+Redux Toolkit   | JavaScript (React, Next.js)            | Manejo de estado global                                 | Facilita la gestión de datos complejos en la aplicación
+RxJS            | TypeScript (Angular)                   | Programación reactiva                                   | Manejo eficiente de eventos y datos asíncronos
+Formik          | JavaScript (React, Next.js)            | Manejo de formularios                                  | Simplifica validación y control de formularios complejos
+Chart.js        | JavaScript (React, Angular, Next.js)   | Visualización de datos                                  | Permite mostrar reportes, estadísticas y dashboards
