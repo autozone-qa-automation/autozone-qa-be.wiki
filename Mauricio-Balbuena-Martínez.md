@@ -64,6 +64,61 @@
 
 <br><br>
 
+<b>FRAMEWORKS PARA FRONTEND</b>
+<table border="1">
+  <tr>
+    <th>Framework</th>
+    <th>Lenguaje</th>
+    <th>Tipo</th>
+    <th>Fidelidad</th>
+    <th>Pros</th>
+    <th>Contras</th>
+    <th>Selección</th>
+    <th>Justificación</th>
+  </tr>
+  <tr>
+    <td>Next.js</td>
+    <td>JavaScript</td>
+    <td>Framework de React</td>
+    <td>Alta</td>
+    <td>Soporta SSR y mejora el rendimiento y SEO</td>
+    <td>Más complejo que React puro</td>
+    <td></td>
+    <td>Buena opción para aplicaciones más grandes y optimizadas</td>
+  </tr>
+  <tr>
+    <td>Vite</td>
+    <td>JavaScript</td>
+    <td>Herramienta de build</td>
+    <td>Alta</td>
+    <td>Arranque rápido y entorno de desarrollo muy ágil</td>
+    <td>No es un framework completo</td>
+    <td>✔</td>
+    <td>Se puede usar junto con React para mejorar el desarrollo</td>
+  </tr>
+  <tr>
+    <td>Angular</td>
+    <td>TypeScript</td>
+    <td>Framework completo</td>
+    <td>Alta</td>
+    <td>Estructura robusta y todo incluido</td>
+    <td>Curva de aprendizaje alta</td>
+    <td></td>
+    <td>Alternativa fuerte si se necesita una arquitectura más estricta</td>
+  </tr>
+  <tr>
+    <td>Vue.js</td>
+    <td>JavaScript</td>
+    <td>Framework progresivo</td>
+    <td>Alta</td>
+    <td>Fácil de aprender y flexible</td>
+    <td>Menor adopción en empresas grandes</td>
+    <td></td>
+    <td>Ideal para proyectos pequeños o medianos</td>
+  </tr>
+</table>
+
+<br><br>
 
 <b>FRAMEWORKS PARA BACKEND</b>
 <table border="1">
