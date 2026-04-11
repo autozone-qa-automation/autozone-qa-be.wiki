@@ -1,6 +1,6 @@
 work      | Finalidad                                      | Lenguaje   | Pros                                      | Contras                                   | Selección | Justificación                                      |
 |----------------|-----------------------------------------------|------------|-------------------------------------------|--------------------------------------------|-----------|---------------------------------------------------|
-| Express.js     | Crear APIs REST y apps web ligeras            | JavaScript | Ligero, rápido, gran ecosistema           | Poca estructura                            | No        |   |
+| Express.js     | Crear APIs REST y apps web ligeras            | JavaScript | Ligero, rápido, gran ecosistema           | Poca estructura                            | Sí        |   |
 | Django         | Desarrollo web completo (full-stack)          | Python     | Seguro, incluye ORM y herramientas        | Puede ser pesado                           | No        |      |
 | Spring Boot    | Aplicaciones empresariales y microservicios   | Java       | Escalable, robusto                        | Curva de aprendizaje alta                  | No        |                    |
 | Laravel        | Desarrollo web moderno                        | PHP        | Fácil de usar, sintaxis elegante          | Menor rendimiento                          | No        |           |
