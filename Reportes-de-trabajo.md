@@ -226,14 +226,14 @@
       <td>Organizar una sesión rápida de pair programming entre los desarrolladores afectados para resolver los conflictos juntos.</td>
     </tr>
     <tr>
-      <td>PR-003\n</td>
+      <td>PR-003</td>
       <td>Mala estimación de tiempos de desarrollo\n</td>
       <td>Es difícil medir la complejidad real de las tareas en las etapas iniciales de la planeación del proyecto\n</td>
-      <td>Los developers no pueden terminar sus tickets en la cantidad de puntos asignados, retrasando los Sprints posteriores.\n</td>
+      <td>Los developers no pueden terminar sus tickets en la cantidad de puntos asignados, retrasando los Sprints posteriores.</td>
       <td>3</td>
       <td>4</td>
       <td>12</td>
-      <td>Dividir las historias grandes en subtareas técnicas muy pequeñas y realizar sesiones de Planning Poker detalladas.\n</td>
+      <td>Dividir las historias grandes en subtareas técnicas muy pequeñas y realizar sesiones de Planning Poker detalladas.</td>
       <td>Organizar una sesión rápida de pair programming entre los desarrolladores afectados para resolver los conflictos juntos.</td>
     </tr>
     <tr>
@@ -245,7 +245,7 @@
       <td>4</td>
       <td>16</td>
       <td>Definir un buen flujo de trabajo, orden de depencia de tickets, y definidir datos y estructuras globales para usar como datos mock.</td>
-      <td>Reasignar temporalmente al desarrollador inactivo para que haga pair programming y ayude a terminar la tarea que está bloqueando el flujo.\n</td>
+      <td>Reasignar temporalmente al desarrollador inactivo para que haga pair programming y ayude a terminar la tarea que está bloqueando el flujo.</td>
     </tr>
     <tr>
       <td>PR-005</td>
