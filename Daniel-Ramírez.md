@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<h2>Frameworks y librerias</h2>
+<h2>Frameworks</h2>
 </head>
 <body>
 
@@ -71,6 +71,14 @@
 </table>
 
 <br>
+
+</body>
+
+<head>
+<meta charset="UTF-8">
+<h2>Librerias</h2>
+</head>
+<body>
 
 <!-- FRONTEND -->
 <table border="1">
