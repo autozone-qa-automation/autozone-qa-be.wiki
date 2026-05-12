@@ -155,4 +155,146 @@
 </table>
 
 </body>
+
+<head>
+  <meta charset="UTF-8">
+  <h2>Checklist - Diseño de Base de Datos</h2>
+</head>
+<body>
+
+  <input type="checkbox" id="db1">
+  <label for="db1">1. Cada tabla está relacionada con requisitos funcionales, casos de uso o secciones del SRS mediante referencias claras.</label>
+  <br><br>
+
+  <input type="checkbox" id="db2">
+  <label for="db2">2. Todas las entidades necesarias para cubrir los requisitos funcionales están incluidas en el diseño.</label>
+  <br><br>
+
+  <input type="checkbox" id="db3">
+  <label for="db3">3. Las relaciones entre tablas representan correctamente los flujos principales, alternos y de error.</label>
+  <br><br>
+
+  <input type="checkbox" id="db4">
+  <label for="db4">4. Las reglas de negocio están reflejadas mediante restricciones y validaciones.</label>
+  <br><br>
+
+  <input type="checkbox" id="db5">
+  <label for="db5">5. Cada tabla tiene una llave primaria definida y nombres consistentes.</label>
+  <br><br>
+
+  <input type="checkbox" id="db6">
+  <label for="db6">6. Los tipos de datos seleccionados son adecuados para la información almacenada.</label>
+  <br><br>
+
+  <input type="checkbox" id="db7">
+  <label for="db7">7. Las relaciones entre entidades están correctamente implementadas.</label>
+  <br><br>
+
+  <input type="checkbox" id="db8">
+  <label for="db8">8. El diseño evita redundancia innecesaria y aplica normalización cuando corresponde.</label>
+  <br><br>
+
+  <input type="checkbox" id="db9">
+  <label for="db9">9. Las restricciones importantes como UNIQUE, NOT NULL o DEFAULT están documentadas.</label>
+  <br><br>
+
+  <input type="checkbox" id="db10">
+  <label for="db10">10. El diseño incluye evidencia verificable como diagramas ER o referencias al SRS.</label>
+
+</body>
+
+<head>
+  <meta charset="UTF-8">
+  <h2>Checklist - Diseño de Servicios Web</h2>
+</head>
+<body>
+
+  <input type="checkbox" id="sw1">
+  <label for="sw1">1. Cada endpoint está relacionado con requisitos funcionales o casos de uso mediante referencias claras.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw2">
+  <label for="sw2">2. Todos los endpoints necesarios para la funcionalidad están definidos sin omisiones.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw3">
+  <label for="sw3">3. Los endpoints utilizan correctamente métodos HTTP como GET, POST, PUT y DELETE.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw4">
+  <label for="sw4">4. Los flujos principales, alternos y de error están contemplados en el servicio.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw5">
+  <label for="sw5">5. Las respuestas incluyen códigos adecuados como 200, 201, 400, 404 y 409.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw6">
+  <label for="sw6">6. Los requestBody utilizan schemas bien estructurados y validaciones básicas.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw7">
+  <label for="sw7">7. Las reglas de negocio y restricciones del SRS están reflejadas en validaciones del servicio.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw8">
+  <label for="sw8">8. Cada endpoint incluye summary, description y tags claros.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw9">
+  <label for="sw9">9. El archivo cumple con OpenAPI 3.x y funciona correctamente en Swagger Editor.</label>
+  <br><br>
+
+  <input type="checkbox" id="sw10">
+  <label for="sw10">10. El diseño incluye evidencia verificable como documentación OpenAPI y ejemplos de requests/responses.</label>
+
+</body>
+
+<head>
+  <meta charset="UTF-8">
+  <h2>Checklist - Diseño de UI</h2>
+</head>
+<body>
+
+  <input type="checkbox" id="ui1">
+  <label for="ui1">1. Cada pantalla o componente está relacionado con requisitos funcionales o casos de uso mediante referencias claras.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui2">
+  <label for="ui2">2. Todas las funcionalidades requeridas están representadas en la interfaz.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui3">
+  <label for="ui3">3. La UI contempla flujos principales, alternos y mensajes de error definidos en el SRS.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui4">
+  <label for="ui4">4. Las validaciones y reglas de negocio están reflejadas en formularios y componentes.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui5">
+  <label for="ui5">5. Los nombres, botones y mensajes son claros y consistentes.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui6">
+  <label for="ui6">6. La navegación sigue el flujo funcional definido en los casos de uso.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui7">
+  <label for="ui7">7. Los formularios muestran mensajes claros para errores y acciones exitosas.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui8">
+  <label for="ui8">8. El diseño mantiene consistencia visual entre componentes y pantallas.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui9">
+  <label for="ui9">9. Los elementos importantes de la interfaz son visibles y accesibles.</label>
+  <br><br>
+
+  <input type="checkbox" id="ui10">
+  <label for="ui10">10. El diseño incluye evidencia verificable como mockups, wireframes o prototipos.</label>
+
+</body>
 </html>
+
