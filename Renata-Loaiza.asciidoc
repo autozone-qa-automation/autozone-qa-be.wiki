@@ -1,0 +1,405 @@
+[cols="1,1,1,2,2,2,1,2", options="header"]
+|===
+| Librería
+| Lenguaje
+| Framework
+| Finalidad
+| Pros
+| Contras
+| Selección
+| Justificación
+
+| Axios
+| JavaScript
+| React / Angular / Vue
+| Peticiones HTTP
+| Fácil uso, promesas
+| Dependencia externa
+| Sí
+| Comunicación con backend
+
+| Angular Material
+| TypeScript
+| Angular
+| Componentes UI
+| Integración nativa, diseño consistente
+| Menos flexible
+| Sí
+| UI rápida en Angular
+
+| Vue Router
+| JavaScript
+| Vue.js
+| Navegación
+| Ligero, fácil integración
+| Solo para Vue
+| Sí
+| Manejo de rutas
+
+| Solid Router
+| JavaScript
+| SolidJS
+| Navegación
+| Muy rápido
+| Ecosistema pequeño
+| No
+| Framework menos usado
+
+| Flutter Material
+| Dart
+| Flutter
+| Componentes UI
+| Multiplataforma, buen diseño
+| No es web puro
+| No
+| Enfocado más a mobile
+
+| Django REST Framework
+| Python
+| Django
+| Crear APIs REST
+| Rápido, seguro
+| Menos flexible
+| Sí
+| Backend robusto
+
+| Express Middleware
+| JavaScript
+| Express.js
+| Manejo de peticiones
+| Ligero, flexible
+| Poco estructurado
+| Sí
+| Base del backend Node
+
+| Spring Data JPA
+| Java
+| Spring Boot
+| Acceso a base de datos
+| Reduce código SQL
+| Complejo
+| Sí
+| Persistencia eficiente
+
+| Flask Extensions
+| Python
+| Flask
+| Extender funcionalidades
+| Muy flexible
+| Configuración manual
+| No
+| Requiere más trabajo
+
+| NestJS Modules
+| TypeScript
+| NestJS
+| Estructura backend
+| Escalable, organizado
+| Curva de aprendizaje
+| Sí
+| Arquitectura sólida
+
+|===
+
+= CHECKLISTS DE REVISIÓN DE DISEÑO — Proyecto AutoZone
+
+*Base:* SRS v1.1 "Automatización de pruebas" +
+*Cumple:* Sí / No / N/A
+
+== 1. Diseño de Base de Datos (Modelo Relacional / E-R)
+
+[cols="1,4,2,1,3", options="header"]
+|===
+| ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Sección SRS | Cumple | Comentarios / Acción Requerida
+
+| BD-01
+| ¿Cada entidad del diagrama (Servicio, Release, Feature, Test Case, Tag, Script, Usuario) mapea directamente a un épico del SRS sin omisiones?
+| §3.2.1 a §3.2.6 (Épicos 1–6)
+|
+|
+
+| BD-02
+| ¿Los atributos persistidos están definidos en el Apéndice A (Data Dictionary) o se justifican como decisión de diseño documentada?
+| Apéndice A
+|
+|
+
+| BD-03
+| ¿Los campos diseñados permiten almacenar toda la información requerida por los Test Cases (título, feature, descripción, tipo, pre/postcondiciones, entradas, pasos, salida esperada)?
+| §3.2.5 H1
+|
+|
+
+| BD-04
+| ¿Las llaves primarias, foráneas y restricciones UNIQUE reflejan las reglas del SRS: Feature.id autoincremental, Servicio.nombre único, Feature asociado a un único Servicio, Script asociado 1:1 a Test Case?
+| §3.2.3, §3.2.4 H4, §3.2.6 H3
+|
+|
+
+| BD-05
+| ¿Los campos obligatorios están NOT NULL (título, pasos y salida esperada de Test Case; nombre de Release y Servicio) y los opcionales admiten NULL (descripción, pre/postcondiciones, entradas)?
+| §3.2.2 H1, §3.2.3, §3.2.5 H1
+|
+|
+
+| BD-06
+| ¿Existen restricciones CHECK o catálogos para los dominios enumerados: `Release.estado ∈ {Borrador, Activo}` y `TestCase.tipo ∈ {Regresion, On-demand}`?
+| Apéndice A
+|
+|
+
+| BD-07
+| ¿El diseño soporta los flujos alternos y de error: Release inmutable excepto `estado`, eliminación de Release solo si Borrador y sin asociaciones, borrado lógico de Test Case?
+| §3.2.2 H4, §3.2.5 H3
+|
+|
+
+| BD-08
+| ¿Las FK declaran ON DELETE / ON UPDATE explícitos y coherentes con el comportamiento esperado al eliminar Servicios, Features o Test Cases?
+| §3.2.3, §3.2.4 H7, §3.2.5 H3
+|
+|
+
+| BD-09
+| ¿Existen índices sobre los campos usados en búsqueda (Servicio.nombre, Release.fechaLanzamiento, Tag.nombre) para cumplir los tiempos de respuesta exigidos?
+| RNF-01, RNF-02
+|
+|
+
+| BD-10
+| ¿Las contraseñas se almacenan con hash + sal (bcrypt/Argon2/PBKDF2), prohibiendo texto plano?
+| RNF-06
+|
+|
+
+| BD-11
+| ¿Se provee un diccionario de datos con tipos precisos (VARCHAR(n), TIMESTAMP, BOOLEAN), longitudes y descripciones, sin términos genéricos como "texto"?
+| Apéndice A
+|
+|
+
+| BD-12
+| ¿El script DDL es idempotente, versionado por migraciones y consistente 1:1 con el ERD?
+| N/A – Estándar Interno
+|
+|
+|===
+
+== 2. Diseño de Servicios Web (API / Endpoints)
+
+[cols="1,4,2,1,3", options="header"]
+|===
+| ID | Criterio de Revisión | ID Requisito / Caso de Uso | Cumple | Comentarios / Acción Requerida
+
+| API-01
+| ¿Existe al menos un endpoint documentado en OpenAPI/Swagger para cada función del producto del SRS?
+| §2.1 funciones 1–9
+|
+|
+
+| API-02
+| ¿Existen endpoints CRUD completos para Servicio, Feature y Test Case?
+| §3.2.3, §3.2.4, §3.2.5
+|
+|
+
+| API-03
+| ¿Existen endpoints para Release (crear, listar, detalle, actualizar estatus, eliminar) que respeten la inmutabilidad excepto en `estatus`?
+| §3.2.2 H1–H5
+|
+|
+
+| API-04
+| ¿Existen endpoints para generar reportes por servicio, rango de fechas y tag, más descarga en CSV?
+| §3.2.1 H1, H2, H3, H5
+|
+|
+
+| API-05
+| ¿Existen endpoints para generar scripts on-demand y de regresión, y para descargar el script con nombre identificable?
+| §3.2.6 H1, H2, H4
+|
+|
+
+| API-06
+| ¿Se documentan códigos de error específicos para cada flujo alterno: 422 (validación), 409 (duplicado o conflicto), 401 (sin auth), 403 (no autorizado), 404 (no existe)?
+| §3.2.2 H4, §3.2.3, §3.2.5 H1
+|
+|
+
+| API-07
+| ¿Los esquemas marcan como `required` los campos obligatorios y declaran como `enum` los valores de `estatus` y `tipo` con los valores exactos del Apéndice A?
+| §3.2.2 H1, §3.2.5 H1, Apéndice A
+|
+|
+
+| API-08
+| ¿El endpoint de actualización de Release rechaza modificaciones a cualquier campo distinto de `estatus` con respuesta 422?
+| §3.2.2 H4
+|
+|
+
+| API-09
+| ¿El endpoint de eliminación de Release devuelve 409 si no está en Borrador o tiene elementos asociados?
+| §3.2.2 H4
+|
+|
+
+| API-10
+| ¿El endpoint de asociación impide que un Feature se asocie a un segundo Servicio (409 Conflict)?
+| §3.2.3 "Asociar features"
+|
+|
+
+| API-11
+| ¿El endpoint de generación de scripts entrega un único archivo aunque se seleccionen N test cases?
+| §3.2.6 H1, H2
+|
+|
+
+| API-12
+| ¿Existen endpoints de login y logout? El login no retorna el hash, los logs no registran credenciales y el token expira al abandonar la aplicación.
+| §2.1 fn 9, RNF-03, RNF-05, RNF-06
+|
+|
+
+| API-13
+| ¿Los endpoints validan que los IDs no permitan enumeración no autorizada (sin IDOR), conforme OWASP API1?
+| RNF-04
+|
+|
+
+| API-14
+| ¿Las URIs siguen una convención REST consistente (sustantivos en plural, jerarquía clara) y el API tiene versionado (`/api/v1/`)?
+| N/A – Estándar Interno
+|
+|
+
+| API-15
+| ¿Los endpoints de listado incluyen paginación y filtros para cumplir los tiempos de respuesta exigidos?
+| RNF-01 (≤ 2 s), RNF-02 (≤ 5 s)
+|
+|
+|===
+
+== 3. Diseño de Interfaz de Usuario (UI / Prototipos)
+
+[cols="1,4,2,1,3", options="header"]
+|===
+| ID | Criterio de Revisión | ID Requisito / Escenario | Cumple | Comentarios / Acción Requerida
+
+| UI-01
+| ¿El prototipo incluye las 5 pantallas del SRS (Release, Service, Features, Test Cases, Reports) y son consistentes con los wireframes?
+| §3.5
+|
+|
+
+| UI-02
+| ¿Existen pantallas de inicio de sesión y mecanismo visible de cierre de sesión?
+| §2.1 fn 7 y 9
+|
+|
+
+| UI-03
+| ¿El prototipo cubre los flujos "Happy Path" de creación de Release, Servicio, Feature y Test Case con sus campos obligatorios y opcionales?
+| §3.2.2 H1, §3.2.3, §3.2.4 H5, §3.2.5 H1
+|
+|
+
+| UI-04
+| ¿La navegación permite recorrer la jerarquía Release → Servicio → Feature → Test Case con breadcrumbs y retroceso?
+| §3.2.2 H3
+|
+|
+
+| UI-05
+| ¿La pantalla Reports soporta los 3 modos de búsqueda (servicio, rango de fechas, tag) con autocompletado, checkbox de selección y descarga en CSV?
+| §3.2.1 H1–H3, H5–H8
+|
+|
+
+| UI-06
+| ¿Existe flujo navegable para seleccionar release + servicio + features y generar/descargar el paquete de scripts?
+| §2.1 fn 8, §3.2.6
+|
+|
+
+| UI-07
+| ¿La edición de Release deshabilita visualmente todos los campos excepto `estatus` y lo comunica al usuario?
+| §3.2.2 H4
+|
+|
+
+| UI-08
+| ¿Los flujos alternos (eliminar Servicio, Feature, Test Case, Release) muestran modal de confirmación previo y mensaje de éxito posterior?
+| §3.2.3, §3.2.4 H7, §3.2.5 H3, RNF-10
+|
+|
+
+| UI-09
+| ¿El intento de eliminar Release no-borrador o con asociaciones muestra mensaje explicativo con alternativa?
+| §3.2.2 H4
+|
+|
+
+| UI-10
+| ¿El diseño define dónde y cómo se muestran los mensajes de error (banners, tooltips, toasts) ante fallos de generación de reporte, preservando la selección del usuario?
+| RNF-08
+|
+|
+
+| UI-11
+| ¿Los formularios marcan visualmente los campos obligatorios, validan inline y dan foco automático al primer campo con error?
+| §3.2.2 H1, §3.2.5 H1
+|
+|
+
+| UI-12
+| ¿Los selectores de `estatus` y `tipo` ofrecen únicamente los valores definidos en el Apéndice A (Borrador/Activo, Regresion/On-demand)?
+| Apéndice A
+|
+|
+
+| UI-13
+| ¿La UI impide asociar un Feature a más de un Servicio y crear un Servicio con nombre duplicado, mostrando mensajes específicos?
+| §3.2.3
+|
+|
+
+| UI-14
+| ¿Las listas vacías (Feature sin Test Cases, reportes sin resultados) muestran un estado explicativo, no un error?
+| §3.2.4 H3
+|
+|
+
+| UI-15
+| ¿Los componentes visuales tienen especificaciones claras de estados (Hover, Active, Disabled, Error, Loading) para el equipo de Frontend?
+| N/A – Estándar UX/UI
+|
+|
+
+| UI-16
+| ¿El diseño es consistente en todas las pantallas (navegación, botones, tablas) y compatible con las versiones recientes de Chrome, Firefox, Edge y Safari?
+| RNF-09, RNF-13
+|
+|
+|===
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+
+ 
+
+ 
+
+ 
+
