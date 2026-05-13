@@ -18,7 +18,7 @@
 |---|---|---|---|
 | BD-01 | Modelo de entidades principales | El modelo de base de datos debe incluir las entidades necesarias para representar Release, Servicio, Feature, Test Case, Script, Reporte, Usuario, Rol y Tag. | Diagrama entidad-relación y diccionario de datos. |
 | BD-02 | Relación jerárquica del SRS | La base de datos debe representar correctamente la estructura jerárquica Release, Servicio, Feature, Test Case. | Llaves primarias, llaves foráneas, cardinalidades y reglas de integridad referencial. |
-| BD-03 | Restricción de Release con un solo Servicio | El diseño debe garantizar que cada Release esté asociado únicamente a un Servicio, respetando la restricción definida en el SRS. | FK `service_id` en Release o relación equivalente con restricción documentada. |
+| BD-03 | Restricción de Release con un solo Servicio | El diseño debe garantizar que cada Release esté asociado únicamente a un Servicio, respetando la restricción definida en el SRS. | FK "service_id" en Release o relación equivalente con restricción documentada. |
 | BD-04 | Validaciones de unicidad y obligatoriedad | El diseño debe impedir servicios duplicados, nombres obligatorios vacíos, features duplicados donde aplique y test cases incompletos en sus campos requeridos. | Constraints "UNIQUE", "NOT NULL", enums y validaciones documentadas. |
 | BD-05 | Soporte para reportes, CSV y scripts | El modelo debe permitir consultar reportes por servicio, tag y rango de fechas, así como asociar scripts a Test Cases para su generación y descarga. | Tablas, relaciones, índices o consultas diseñadas para reportes y generación/descarga de scripts. |
 
