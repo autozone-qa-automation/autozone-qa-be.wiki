@@ -30,8 +30,6 @@
 - [ ] El modelo soporta test cases de tipo `Regresión` y `On-demand`.
 - [ ] El modelo contempla comportamiento para features sin test cases.
 - [ ] El modelo soporta generación de scripts a partir de múltiples test cases.
-
-## 4. Reglas de Negocio y Validaciones
 - [ ] El nombre de un servicio es único.
 - [ ] El identificador de Feature es único y autoincrementable.
 - [ ] Un release no puede tener más de un servicio asociado.
@@ -116,7 +114,6 @@
 
 # Checklist de Revisión — Diseño de UI
 
-## 1. Trazabilidad con el SRS
 - [ ] Cada pantalla o componente referencia el requerimiento funcional correspondiente.
 - [ ] Las pantallas reflejan los wireframes definidos en el SRS.
 - [ ] Los componentes cubren criterios de aceptación específicos del SRS.
