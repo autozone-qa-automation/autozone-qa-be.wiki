@@ -1,3 +1,32 @@
+# Checklist de diseño
+
+## Diseño de Base de Datos
+- [ ] Definir entidades principales y sus relaciones (Releases, Servicios, Features, Test Cases y Scripts)
+- [ ] Diseñar el modelo relacional con integridad referencial y normalización básica
+- [ ] Definir estructura para filtros y tags utilizados en consultas y reportes
+- [ ] Crear índices para optimizar búsquedas y reportes frecuentes
+- [ ] Documentar el modelo de datos y reglas de negocio principales
+
+---
+
+## Diseño de Servicios Web
+- [ ] Definir endpoints REST para CRUD de Releases, Servicios, Features y Test Cases
+- [ ] Diseñar endpoint para generación y descarga de paquetes de scripts
+- [ ] Implementar filtros de consulta por release, servicio, fechas y tags
+- [ ] Definir validaciones, manejo de errores y códigos HTTP adecuados
+- [ ] Documentar APIs con Swagger/OpenAPI
+
+---
+
+## Diseño de UI
+- [ ] Diseñar flujo principal de navegación del sistema
+- [ ] Crear interfaces para gestión de Releases, Servicios, Features y Test Cases
+- [ ] Diseñar pantalla de generación de paquetes descargables
+- [ ] Implementar tablas con filtros, búsqueda y exportación de resultados
+- [ ] Garantizar diseño responsive, consistente y fácil de usar
+
+
+
 <table>
   <thead>
     <tr>
