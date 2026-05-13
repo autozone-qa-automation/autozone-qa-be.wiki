@@ -31,3 +31,19 @@
 | Log4j | Java | Spring / Java | Manejo de logs | Permite registrar eventos y errores | Configuración inicial | No | No lo elegiría porque no es indispensable para el proyecto |
 
 ## Calidad de Software, Revisión de Diseño
+
+### Diseño de Base de Datos
+|  | Punto | Cumple | No cumple |
+|----------|----------|----------|----------|
+| 1 | Cada tabla del modelo debe poder relacionarse con por lo menos un requisito funcional del SRS |  |  |
+| 2 | Todos los requisitos que almacenan información del SRS tienen una tabla o entidad correspondiente |  |  |
+| 3 | Todas las tablas tienen una llave primaria definida |  |  |
+| 4 | Las relaciones definidas entre tablas (1 a N, 1 a 1...) coinciden con los flujos descritos en el SRS |  |  |
+| 5 | Las columnas que se definieron como obligatorias tienen restricción NOT NULL |  |  |
+| 6 | Los nombres de las tablas están en Camel Case y en plural |  |  |
+| 7 | Todos los ID´s son autoincrementales |  |  |
+| 7 | Los nombres de las tablas pueden ser relacionados con lo descrito en el SRS, sin abreviaciones y descriptivos de su contenido |  |  |
+
+### Diseño de Servicios Web
+
+### Diseño de UI
