@@ -23,12 +23,6 @@
 
 # Checklist
 
-## Instrucciones de Revisión
-Para que la revisión sea considerada válida y libre de ambigüedad:
-1. **Evidencia Obligatoria:** Cada fila debe contar con el ID exacto del requisito, caso de uso o regla de negocio del SRS en la columna de trazabilidad.
-2. **Evaluación Binaria:** El cumplimiento es **Sí**, **No** o **N/A** (No Aplica). No se aceptan cumplimientos parciales; si falta un detalle, se marca como "No" y se levanta un ticket de corrección.
-3. **Cobertura Exhaustiva:** Se debe cruzar este checklist junto con la Matriz de Trazabilidad de Requisitos (RTM) para asegurar que no existan omisiones.
-
 ---
 
 ## 1. Diseño de Base de Datos (Modelo Relacional / E-R)
