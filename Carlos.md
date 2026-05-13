@@ -27,3 +27,61 @@
 | **Express.js** | JavaScript | El estándar de Node.js; extremadamente flexible. | No impone estructura; fácil crear código "espagueti". | | Útil para middlewares sencillos o servicios de orquestación rápidos. |
 
 ---
+
+# Aseguramiento de Calidad: Checklists de Diseño - Proyecto AutoZone
+
+Este documento contiene los checklists necesarios para la revisión de los artefactos de diseño del proyecto de automatización. El objetivo es identificar defectos de manera temprana y asegurar que los productos cumplan con los estándares definidos.
+
+---
+
+## 1. Diseño de Base de Datos (Modelo Relacional)
+*Basado en el Diccionario de Datos y el diagrama ER.*
+
+| ID | Criterio de Aceptación | Estado (P/F/NA) | Observaciones |
+|:---|:---|:---:|:---|
+| **DB.1** | ¿Cada tabla cuenta con una Clave Primaria (PK) única y autoincremental? | [ ] | |
+| **DB.2** | ¿Se mantienen las convenciones de nomenclatura (CamelCase/snake_case) de forma consistente? | [ ] | |
+| **DB.3** | ¿Las Claves Foráneas (FK) coinciden exactamente en tipo de dato con su PK de origen? | [ ] | |
+| **DB.4** | ¿Los campos obligatorios (NOT NULL) están correctamente identificados en el diccionario? | [ ] | |
+| **DB.5** | ¿La tabla `ReleasedFeatures` resuelve correctamente la relación M:N entre Releases y Features? | [ ] | |
+| **DB.6** | ¿El campo `hashPassword` tiene una longitud suficiente (255) para algoritmos de cifrado modernos? | [ ] | |
+| **DB.7** | ¿Se definieron valores por defecto o tipos `ENUM` para estados (ej. Estatus en Releases)? | [ ] | |
+| **DB.8** | ¿La estructura permite el borrado lógico mediante el campo `isActive` en la tabla Usuarios? | [ ] | |
+
+---
+
+## 2. Diseño de Servicios Web (APIs)
+*Enfoque en la arquitectura de servicios y comunicación de datos.*
+
+| ID | Criterio de Aceptación | Estado (P/F/NA) | Observaciones |
+|:---|:---|:---:|:---|
+| **API.1** | ¿Cada servicio tiene una descripción de propósito alineada con los requerimientos del negocio? | [ ] | |
+| **API.2** | ¿Se han definido las URLs base y la estructura de los endpoints para cada recurso? | [ ] | |
+| **API.3** | ¿Los métodos HTTP (GET, POST, PUT, DELETE) se usan correctamente según la acción? | [ ] | |
+| **API.4** | ¿El diseño contempla la validación de roles (admin, dev, read_only) para el acceso a servicios? | [ ] | |
+| **API.5** | ¿Se han definido los formatos de entrada y salida (JSON) para las peticiones? | [ ] | |
+| **API.6** | ¿Existe una relación clara entre los `Test Cases` y los servicios que deben validar? | [ ] | |
+| **API.7** | ¿Se incluyen códigos de respuesta estándar (200 OK, 201 Created, 400 Bad Request, etc.)? | [ ] | |
+
+---
+
+## 3. Diseño de UI (Interfaz de Usuario)
+*Basado en los prototipos de baja/alta fidelidad (Wireframes).*
+
+| ID | Criterio de Aceptación | Estado (P/F/NA) | Observaciones |
+|:---|:---|:---:|:---|
+| **UI.1** | ¿La interfaz utiliza los colores corporativos de AutoZone (Rojo, Naranja, Gris)? | [ ] | |
+| **UI.2** | ¿El menú lateral (Sidebar) es consistente en todas las vistas (Dashboard, Releases, etc.)? | [ ] | |
+| **UI.3** | ¿Los elementos de acción (Botones "+ New") son visualmente jerárquicos y fáciles de localizar? | [ ] | |
+| **UI.4** | ¿Existen indicadores visuales claros para el estatus de los Releases (Etiquetas de color)? | [ ] | |
+| **UI.5** | ¿Los formularios de captura (ej. New Release) incluyen todos los campos del diccionario? | [ ] | |
+| **UI.6** | ¿Se respeta la alineación y el espaciado (grid) en las tarjetas de información de servicios? | [ ] | |
+| **UI.7** | ¿El diseño es intuitivo para el flujo de trabajo: Feature -> Test Case -> Script? | [ ] | |
+| **UI.8** | ¿La tipografía es legible y mantiene una jerarquía de títulos (H1, H2, Cuerpo)? | [ ] | |
+
+---
+
+## Notas de Revisión
+* **P:** Pasa (Cumple el criterio).
+* **F:** Falla (Requiere corrección).
+* **NA:** No Aplica.
