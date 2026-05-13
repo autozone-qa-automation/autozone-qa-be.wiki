@@ -29,3 +29,5 @@
 | Prisma | TypeScript | Node.js | ORM para base de datos | Tipado fuerte y consultas simples | Limitaciones en consultas complejas | Sí | Lo elegiría porque simplifica el manejo de la base de datos |
 | Mockito | Java | Spring / Java | Simular objetos en pruebas | Facilita pruebas unitarias | Puede ser complejo al inicio | Sí | Lo elegiría porque permite probar el código de forma aislada |
 | Log4j | Java | Spring / Java | Manejo de logs | Permite registrar eventos y errores | Configuración inicial | No | No lo elegiría porque no es indispensable para el proyecto |
+
+## Calidad de Software, Revisión de Diseño
