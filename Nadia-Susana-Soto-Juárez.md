@@ -26,6 +26,7 @@
 - [ ] Garantizar diseño responsive, consistente y fácil de usar
 
 
+# Ejercicio tabla
 
 <table>
   <thead>
