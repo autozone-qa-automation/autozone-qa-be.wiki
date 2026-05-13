@@ -23,7 +23,7 @@
 - [ ] Crear interfaces para gestión de Releases, Servicios, Features y Test Cases
 - [ ] Diseñar pantalla de generación de paquetes descargables
 - [ ] Implementar tablas con filtros, búsqueda y exportación de resultados
-- [ ] Garantizar diseño responsive, consistente y fácil de usar
+- [ ] Asegurarse que esté alineado con el SRS
 
 
 # Ejercicio tabla
