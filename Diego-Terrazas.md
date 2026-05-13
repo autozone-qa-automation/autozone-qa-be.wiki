@@ -1,3 +1,44 @@
+# Design Review Checklist
+
+Basado en el SRS del sistema de automatización de pruebas.
+
+---
+
+# Diseño de Base de Datos
+
+- Validar trazabilidad entre entidades y requerimientos del SRS.
+- Verificar relaciones Release → Servicio → Feature → Test Case.
+- Confirmar integridad referencial mediante llaves foráneas.
+- Validar unicidad de nombres de Servicios y Features.
+- Revisar restricciones de edición y estados de Release.
+- Confirmar soporte para reportes, tags y generación de scripts.
+- Verificar normalización y escalabilidad del modelo de datos.
+
+---
+
+# Diseño de Servicios Web
+
+- Verificar cobertura de endpoints para todos los requerimientos funcionales.
+- Confirmar validación de autenticación y autorización por roles.
+- Revisar consistencia de métodos HTTP y rutas REST.
+- Validar manejo de errores y mensajes de respuesta claros.
+- Confirmar soporte para filtros por servicio, tag y fechas.
+- Revisar generación y descarga de reportes y scripts.
+- Verificar trazabilidad entre endpoints y criterios de aceptación del SRS.
+
+---
+
+# Diseño de UI
+
+- Verificar alineación de pantallas y flujos con wireframes y SRS.
+- Confirmar visualización jerárquica Release → Servicio → Feature → Test Case.
+- Revisar consistencia visual entre pantallas y componentes.
+- Validar formularios y mensajes de error para campos obligatorios.
+- Confirmar soporte para búsqueda, filtros y navegación.
+- Revisar mensajes de confirmación para crear, editar y eliminar elementos.
+- Verificar compatibilidad con navegadores definidos en los RNF.
+
+
 # Tecnologías Frontend y Backend
 
 ## Frontend
