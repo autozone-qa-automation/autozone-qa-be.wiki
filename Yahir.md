@@ -1,3 +1,39 @@
+## 1. Checklist de Diseño de Base de Datos
+[ ] Alineación con los Requisitos: ¿Cada tabla y relación en el diseño responde a un requisito documentado en el SRS?
+
+[ ] Información Completa: ¿Están presentes todas las partes principales del sistema (Releases, Servicios, Features, Test Cases y Scripts)?
+
+[ ] Conexión de Datos: ¿Las tablas están conectadas correctamente mediante sus llaves para evitar errores o pérdida de información?
+
+[ ] Reglas del Sistema: ¿El diseño incluye las restricciones necesarias, como campos que no pueden quedar vacíos o nombres que no se pueden repetir?
+
+[ ] Velocidad de Búsqueda: ¿Se preparó la base de datos para que las búsquedas, reportes y filtros funcionen de manera rápida?
+
+## 2. Checklist de Diseño de Servicios Web
+[ ] ¿Cada servicio web (endpoint) sirve para cumplir una función solicitada en el SRS?
+
+[ ] ¿Existen servicios para crear, leer, actualizar y eliminar la información de Releases, Servicios, Features y Test Cases?
+
+[ ] ¿Está bien diseñado el servicio que permite generar y descargar los paquetes de scripts?
+
+[ ] ¿Los servicios permiten filtrar la información usando datos como el release, servicio, fechas o etiquetas (tags)?
+
+[ ] ¿La documentación explica con claridad qué códigos (ej. 200, 404) y qué mensajes de error se enviarán cuando algo falle?
+
+## 3. Checklist de Diseño UI
+[ ] ¿Cada pantalla del diseño corresponde a una función solicitada en el documento de requisitos (SRS)?
+
+[ ] ¿Están diseñadas todas las vistas para administrar Releases, Servicios, Features, Test Cases y Reportes?
+
+[ ] ¿La pantalla para generar los scripts es fácil de usar y guía al usuario paso a paso?
+
+[ ] ¿El diseño de las tablas muestra claramente dónde estarán los filtros, el buscador y el botón para exportar datos?
+
+[ ] ¿El diseño incluye cómo se verán los mensajes de error, las alertas de confirmación y las advertencias de campos vacíos?
+
+
+
+
 ## Backend
 
 <table>
