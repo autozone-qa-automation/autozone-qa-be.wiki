@@ -1,15 +1,14 @@
 # Checklist — Diseño de Base de Datos
 
-- [ ] Todas las entidades (`Release`, `Servicio`, `Feature`, `Test Case`) están representadas en el modelo de datos según el SRS.
-- [ ] Las relaciones entre entidades reflejan correctamente la jerarquía definida en el SRS.
+- [ ] Todas las entidades (`Release`, `Servicio`, `Feature`, `Test Case`) están representadas en el SRS.
 - [ ] El modelo soporta filtros y reportes por servicio, fecha y tags.
 - [ ] El diseño contempla asociación entre scripts y test cases.
-- [ ] Los nombres de entidades y atributos coinciden con el SRS y Data Dictionary.
+- [ ] Los nombres de entidades y atributos coinciden con el SRS y Diccionario de datos.
 - [ ] Los nombres de servicios y features tienen restricciones para evitar duplicados.
 - [ ] Los IDs y llaves primarias están correctamente definidos y son únicos.
-- [ ] Existen llaves foráneas e integridad referencial entre entidades relacionadas.
+- [ ] Existen llaves foráneas e integridad de referencias entre entidades relacionadas.
 - [ ] El diseño contempla estados válidos para releases y tipos válidos para test cases.
-- [ ] El diseño es claro, legible y compatible con JPA/Hibernate.
+- [ ] El diseño es claro, legible y cumple las reglas de normalización hasta 3NF.
 
 ---
 
@@ -18,10 +17,9 @@
 - [ ] Cada endpoint tiene trazabilidad con un requerimiento funcional del SRS.
 - [ ] Existen endpoints CRUD para releases, servicios, features y test cases.
 - [ ] Los endpoints soportan filtros, generación de reportes y descarga de scripts.
-- [ ] Los endpoints siguen arquitectura REST y rutas versionadas (`/v1/...`).
+- [ ] Los endpoints siguen arquitectura REST con rutas versionadas (`/v1/...`).
 - [ ] El flujo `Controller → Service → Repository → Mapper` se respeta correctamente.
-- [ ] Los controladores no contienen lógica de negocio.
-- [ ] Los DTOs implementan validaciones requeridas (`@NotBlank`, `@Size`, etc.).
+- [ ] Los controladores no tienen lógica de negocio.
 - [ ] Los endpoints manejan correctamente errores `400`, `404` y `500`.
 - [ ] Las respuestas y mensajes coinciden con los criterios de aceptación del SRS.
 - [ ] Swagger/OpenAPI documenta correctamente los servicios web.
@@ -40,6 +38,8 @@
 - [ ] Los componentes mantienen consistencia visual y navegación intuitiva.
 - [ ] La lógica está separada entre componentes, hooks y servicios.
 - [ ] La interfaz es responsive y fácil de usar en distintos tamaños de pantalla.
+- [ ] Se cuentan con pruebas unitarias realizadas en jest. 
+- [ ] El código cuenta con documentación basada en comentarios JSDoc
 
 
 
