@@ -133,3 +133,41 @@
     </tr>
   </tbody>
 </table>
+
+Claro, aquí lo tienes en HTML copy-paste:
+
+<h1>1. Checklist de Base de Datos (ER)</h1>
+<ul>
+  <li>Se valida que todas las entidades mencionadas en el SRS estén representadas correctamente en el modelo, incluyendo Releases, Servicios, Features, Test Cases, Scripts, Usuarios, Roles y Permisos.</li>
+  <li>Se revisa que cada entidad tenga todos los atributos necesarios definidos en el SRS y que los tipos de dato utilizados sean adecuados para cada caso.</li>
+  <li>La checklist comprueba que las relaciones y cardinalidades entre entidades sean correctas, por ejemplo Servicio → Feature o Feature → Test Case, evitando inconsistencias en el modelo.</li>
+  <li>También se valida que existan llaves primarias y foráneas correctamente definidas para mantener integridad referencial dentro de la base de datos.</li>
+  <li>Se revisa el uso de restricciones como UNIQUE, ENUM o CHECK para evitar datos duplicados o valores inválidos dentro del sistema.</li>
+  <li>La checklist contempla reglas de negocio importantes, como el soft delete en Test Cases o las restricciones de edición y eliminación de Releases.</li>
+  <li>Se verifica que la seguridad básica esté considerada, especialmente el almacenamiento de contraseñas mediante hash y el manejo de roles y permisos con RBAC.</li>
+  <li>Además, se revisa la consistencia de nomenclatura en tablas, atributos y relaciones, buscando que el diseño sea claro y mantenible para cualquier desarrollador.</li>
+</ul>
+<hr>
+<h1>2. Checklist de Servicios Web (Swagger / OpenAPI)</h1>
+<ul>
+  <li>Se valida que cada endpoint tenga relación directa con historias de usuario o requisitos funcionales definidos en el SRS para asegurar trazabilidad completa.</li>
+  <li>La checklist revisa que exista cobertura CRUD para las entidades principales como Releases, Services, Features, Test Cases y Usuarios.</li>
+  <li>También se identifican endpoints faltantes importantes, como autenticación, generación de scripts, descarga de archivos y generación de reportes.</li>
+  <li>Se verifica que el diseño siga principios RESTful, utilizando correctamente rutas, nombres de recursos y métodos HTTP como GET, POST, PUT y DELETE.</li>
+  <li>La checklist valida que los DTOs y schemas incluyan campos obligatorios, tipos correctos y enums alineados con las reglas del negocio.</li>
+  <li>Se revisa el manejo de errores y códigos HTTP, asegurando respuestas claras para validaciones, autenticación, duplicados o recursos inexistentes.</li>
+  <li>Además, se comprueba que los endpoints protegidos tengan autenticación y autorización por roles, limitando operaciones según permisos del usuario.</li>
+  <li>Finalmente, se evalúan aspectos de rendimiento y usabilidad de la API, como filtros, paginación y tiempos de respuesta adecuados para consultas grandes.</li>
+</ul>
+<hr>
+<h1>3. Checklist de Interfaz de Usuario (Figma)</h1>
+<ul>
+  <li>Se valida que todas las pantallas principales estén alineadas con las historias de usuario y funcionalidades descritas en el SRS.</li>
+  <li>La checklist revisa que exista una navegación clara entre módulos, siguiendo la jerarquía Release → Servicio → Feature → Test Case.</li>
+  <li>También se comprueba que los formularios tengan correctamente identificados los campos obligatorios y que los botones respondan adecuadamente cuando faltan datos.</li>
+  <li>Se revisa que existan mensajes de éxito, error y validación para mejorar la retroalimentación al usuario durante las operaciones del sistema.</li>
+  <li>La checklist contempla confirmaciones antes de realizar acciones destructivas como eliminar o desactivar elementos importantes.</li>
+  <li>Se valida el flujo completo del wizard de generación de scripts, incluyendo selección de elementos, resumen de datos y opciones de descarga.</li>
+  <li>También se revisa la pantalla de reportes, asegurando filtros funcionales, tablas claras y opciones de exportación CSV.</li>
+  <li>Finalmente, se evalúa la consistencia visual de toda la interfaz, incluyendo sidebar, colores, iconografía, accesibilidad y restricciones visibles según el rol del usuario.</li>
+</ul>
