@@ -2,7 +2,7 @@
 
 
 
-## 🏗️ Capa de Frontend
+## 🏗️ Frontend
 
 | Framework / Herramienta | Lenguaje | Pros | Contras | Selección | Justificación |
 | :--- | :--- | :--- | :--- | :---: | :--- |
@@ -15,7 +15,7 @@
 
 ---
 
-## ⚙️ Capa de Backend
+## ⚙️ Backend
 
 | Framework / Herramienta | Lenguaje | Pros | Contras | Selección | Justificación |
 | :--- | :--- | :--- | :--- | :---: | :--- |
