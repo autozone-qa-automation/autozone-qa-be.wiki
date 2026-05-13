@@ -33,39 +33,39 @@ Para que la revisión sea considerada válida y libre de ambigüedad:
 
 ## 1. Diseño de Base de Datos (Modelo Relacional / E-R)
 
-| ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Sección SRS (Evidencia) | Cumple (Sí/No/N/A) | Comentarios / Acción Requerida |
+| ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Sección SRS | Cumple  | Comentarios / Acción Requerida |
 | :--- | :--- | :--- | :--- | :--- |
-| **BD-01** | **Trazabilidad & Cobertura:** ¿Cada entidad y tabla en el diagrama mapea directamente a un Requisito de Datos (Data Requirement) del SRS sin omisiones? | *[Insertar ID Req]* | | |
-| **BD-02** | **Cobertura Funcional:** ¿Los campos diseñados permiten almacenar toda la información requerida para la ejecución de *todos* los Requisitos Funcionales del sistema? | *[Insertar IDs Req. Funcional]* | | |
-| **BD-03** | **Reglas de Negocio (Restricciones):** ¿Las llaves primarias, foráneas, restricciones `UNIQUE` y `NOT NULL` reflejan explícitamente las reglas de negocio descritas en el SRS? | *[Insertar ID Regla Negocio]* | | |
-| **BD-04** | **Reglas de Negocio (Validaciones):** ¿Se incluyen constraints tipo `CHECK` o triggers para validaciones de dominio y límites numéricos definidos en el documento de requisitos? | *[Insertar ID Regla Negocio]* | | |
-| **BD-05** | **Flujos y Transacciones:** ¿El diseño soporta la atomicidad y el manejo de estados necesarios para los flujos de error y cancelación de transacciones definidos en los Casos de Uso? | *[Insertar ID Caso de Uso]* | | |
-| **BD-06** | **Claridad:** ¿Se provee un diccionario de datos con tipos, longitudes y descripciones claras para que los desarrolladores backend lo implementen sin ambigüedad? | *[Insertar Sección SRS]* | | |
+| **BD-01** | ¿Cada entidad y tabla en el diagrama mapea directamente a un Requisito de Datos (Data Requirement) del SRS sin omisiones? | *[Insertar ID Req]* | | |
+| **BD-02** | ¿Los campos diseñados permiten almacenar toda la información requerida para la ejecución de *todos* los Requisitos Funcionales del sistema? | *[Insertar IDs Req. Funcional]* | | |
+| **BD-03** | ¿Las llaves primarias, foráneas, restricciones `UNIQUE` y `NOT NULL` reflejan explícitamente las reglas de negocio descritas en el SRS? | *[Insertar ID Regla Negocio]* | | |
+| **BD-04** | ¿Se incluyen constraints tipo `CHECK` o triggers para validaciones de dominio y límites numéricos definidos en el documento de requisitos? | *[Insertar ID Regla Negocio]* | | |
+| **BD-05** |  ¿El diseño soporta la atomicidad y el manejo de estados necesarios para los flujos de error y cancelación de transacciones definidos en los Casos de Uso? | *[Insertar ID Caso de Uso]* | | |
+| **BD-06** | ¿Se provee un diccionario de datos con tipos, longitudes y descripciones claras para que los desarrolladores backend lo implementen sin ambigüedad? | *[Insertar Sección SRS]* | | |
 
 ---
 
 ## 2. Diseño de Servicios Web (API / Endpoints)
 
-| ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Caso de Uso (Evidencia) | Cumple (Sí/No/N/A) | Comentarios / Acción Requerida |
+| ID | Criterio de Revisión | ID Requisito / Caso de Uso | Cumple  | Comentarios / Acción Requerida |
 | :--- | :--- | :--- | :--- | :--- |
-| **API-01** | **Trazabilidad & Cobertura:** ¿Existe al menos un endpoint documentado (ej. Swagger/OpenAPI) para cada Requisito Funcional del SRS que requiera procesamiento del servidor? | *[Insertar ID Req. Funcional]* | | |
-| **API-02** | **Flujos Principales:** ¿Los endpoints principales definen explícitamente los *request payloads* y retornan los códigos HTTP de éxito (2xx) correspondientes al flujo ideal? | *[Insertar ID Caso de Uso]* | | |
-| **API-03** | **Flujos Alternos y de Error:** ¿Se documentan respuestas específicas, códigos de error (4xx, 5xx) y mensajes estructurados para *cada* escenario de error y excepción del SRS? | *[Insertar ID Flujo Alterno]* | | |
-| **API-04** | **Reglas de Negocio:** ¿Los esquemas de validación de entrada del servicio restringen tipos de datos, formatos y campos obligatorios de acuerdo con las reglas de negocio? | *[Insertar ID Regla Negocio]* | | |
-| **API-05** | **Comportamiento y Seguridad:** ¿Se especifica claramente el mecanismo de autenticación y los roles requeridos para ejecutar el endpoint, cruzando con la matriz de permisos del SRS? | *[Insertar Req. Seguridad]* | | |
-| **API-06** | **Claridad:** ¿Las rutas (URIs), métodos (GET, POST, etc.) y nombres de variables en el JSON siguen la convención de nomenclatura definida, sin dejar espacio a interpretaciones? | *[N/A - Estándar Interno]* | | |
+| **API-01** | ¿Existe al menos un endpoint documentado (ej. Swagger/OpenAPI) para cada Requisito Funcional del SRS que requiera procesamiento del servidor? | *[Insertar ID Req. Funcional]* | | |
+| **API-02** |  ¿Los endpoints principales definen explícitamente los *request payloads* y retornan los códigos HTTP de éxito (2xx) correspondientes al flujo ideal? | *[Insertar ID Caso de Uso]* | | |
+| **API-03** |  ¿Se documentan respuestas específicas, códigos de error (4xx, 5xx) y mensajes estructurados para *cada* escenario de error y excepción del SRS? | *[Insertar ID Flujo Alterno]* | | |
+| **API-04** | ¿Los esquemas de validación de entrada del servicio restringen tipos de datos, formatos y campos obligatorios de acuerdo con las reglas de negocio? | *[Insertar ID Regla Negocio]* | | |
+| **API-05** |  ¿Se especifica claramente el mecanismo de autenticación y los roles requeridos para ejecutar el endpoint, cruzando con la matriz de permisos del SRS? | *[Insertar Req. Seguridad]* | | |
+| **API-06** | ¿Las rutas (URIs), métodos (GET, POST, etc.) y nombres de variables en el JSON siguen la convención de nomenclatura definida, sin dejar espacio a interpretaciones? | *[N/A - Estándar Interno]* | | |
 
 ---
 
 ## 3. Diseño de Interfaz de Usuario (UI / Prototipos)
 
-| ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Escenario (Evidencia) | Cumple (Sí/No/N/A) | Comentarios / Acción Requerida |
+| ID | Criterio de Revisión  | ID Requisito / Escenario| Cumple  | Comentarios / Acción Requerida |
 | :--- | :--- | :--- | :--- | :--- |
-| **UI-01** | **Trazabilidad & Cobertura:** ¿El prototipo incluye todas las pantallas necesarias para cubrir el 100% de los Requisitos Funcionales orientados al usuario? | *[Insertar ID Req. Funcional]* | | |
-| **UI-02** | **Alineación Flujo Principal:** ¿La navegación del prototipo permite recorrer paso a paso el "Happy Path" descrito en cada Caso de Uso del SRS sin interrupciones? | *[Insertar ID Caso de Uso]* | | |
-| **UI-03** | **Alineación Flujos Alternos:** ¿Existen vistas, modales o estados visuales definidos para los flujos alternos (ej. recuperación de contraseña, cancelación de proceso)? | *[Insertar ID Flujo Alterno]* | | |
-| **UI-04** | **Alineación Flujos de Error:** ¿El diseño detalla explícitamente cómo y dónde se mostrarán los mensajes de error del sistema (ej. banners, tooltips, toasts) ante fallos? | *[Insertar ID Flujo Error]* | | |
-| **UI-05** | **Reglas de Negocio en Frontend:** ¿La interfaz restringe la entrada de datos (ej. maxLength, tipos de input, deshabilitar botones) reflejando las pre-condiciones del SRS? | *[Insertar ID Regla Negocio]* | | |
-| **UI-06** | **Claridad:** ¿Todos los componentes visuales (botones, formularios, tablas) cuentan con especificaciones claras de estados (Hover, Active, Disabled, Error) para el equipo de Frontend? | *[N/A - Estándar UX/UI]* | | |
+| **UI-01** |  ¿El prototipo incluye todas las pantallas necesarias para cubrir el 100% de los Requisitos Funcionales orientados al usuario? | *[Insertar ID Req. Funcional]* | | |
+| **UI-02** | ¿La navegación del prototipo permite recorrer paso a paso el "Happy Path" descrito en cada Caso de Uso del SRS sin interrupciones? | *[Insertar ID Caso de Uso]* | | |
+| **UI-03** | ¿Existen vistas, modales o estados visuales definidos para los flujos alternos (ej. recuperación de contraseña, cancelación de proceso)? | *[Insertar ID Flujo Alterno]* | | |
+| **UI-04** | ¿El diseño detalla explícitamente cómo y dónde se mostrarán los mensajes de error del sistema (ej. banners, tooltips, toasts) ante fallos? | *[Insertar ID Flujo Error]* | | |
+| **UI-05** | ¿La interfaz restringe la entrada de datos (ej. maxLength, tipos de input, deshabilitar botones) reflejando las pre-condiciones del SRS? | *[Insertar ID Regla Negocio]* | | |
+| **UI-06** | ¿Todos los componentes visuales (botones, formularios, tablas) cuentan con especificaciones claras de estados (Hover, Active, Disabled, Error) para el equipo de Frontend? | *[N/A - Estándar UX/UI]* | | |
 
 ---
