@@ -36,7 +36,7 @@
 
 4. Los formularios y componentes visuales muestran correctamente validaciones, campos obligatorios, restricciones y mensajes de confirmación.  
 
-5. Los wireframes o prototipos muestran una navegación y estructura visual claras para permitir una implementación sin ambigüedades.
+5. Los prototipos muestran una navegación y estructura visual claras para permitir una implementación sin ambigüedades.
 
 
 
