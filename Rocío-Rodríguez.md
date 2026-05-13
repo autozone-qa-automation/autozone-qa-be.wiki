@@ -42,8 +42,29 @@
 | 5 | Las columnas que se definieron como obligatorias tienen restricción NOT NULL |  |  |
 | 6 | Los nombres de las tablas están en Camel Case y en plural |  |  |
 | 7 | Todos los ID´s son autoincrementales |  |  |
-| 7 | Los nombres de las tablas pueden ser relacionados con lo descrito en el SRS, sin abreviaciones y descriptivos de su contenido |  |  |
+| 8 | Los nombres de las tablas pueden ser relacionados con lo descrito en el SRS, sin abreviaciones y descriptivos de su contenido |  |  |
 
 ### Diseño de Servicios Web
+|  | Punto | Cumple | No cumple |
+|----------|----------|----------|----------|
+| 1 | Cada endpoint debe poder relacionarse con por lo menos un requisito funcional del SRS |  |  |
+| 2 | Existe al menos un endpoint para cada operación funcional requerida por el sistema |  |  |
+| 3 | Los endpoints usan correctamente métodos HTTP (GET, POST, PUT, DELETE) con Java |  |  |
+| 4 | Las URLs tienen nombres en plural, con guiones medios en vez de espacios, sin verbos |  |  |
+| 5 | Los response de cada endpoint tienen excepciones para duplicado, datos faltantes o error de ser necesarias y lo descrito en el SRS |  |  |
+| 6 | Los servicios consideran validaciones de formato de datos (como Email) |  |  |
+| 7 | Todos los archivos cuentan con el java doc definido como header |  |  |
+| 8 | La documentación de API es clara y permite entender cómo usarla, incluso para alguien sin contexto de la aplicación |  |  |
 
 ### Diseño de UI
+|  | Punto | Cumple | No cumple |
+|----------|----------|----------|----------|
+| 1 | Cada pantalla o vista corresponde a un requisito funcional del SRS |  |  |
+| 2 | Todas las funciones que el usuario debe realizar descritas en el SRS están representadas en la interfaz |  |  |
+| 3 | La navegación entre pantallas coincide con los flujos definidos en el SRS |  |  |
+| 4 | Los campos obligatorios están visualmente identificados |  |  |
+| 5 | Los formularios muestran mensajes de validación (qué se encuentra mal escrito) cuando hay errores de entrada |  |  |
+| 6 | Los botones, colores y componentes mantienen consistencia visual en toda la aplicación |  |  |
+| 7 | Los textos, etiquetas y mensajes son claros y no generan ambigüedad para el usuario, el usuario puede saber qué debe hacer con solo observar la pantalla |  |  |
+| 8 | Cada pantalla tiene dos formas de ser accedida desde el flujo definido |  |  |
+
