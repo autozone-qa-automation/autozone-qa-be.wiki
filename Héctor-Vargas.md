@@ -30,46 +30,40 @@
 
 # Actividad de aprendizaje 4: Calidad de Software, Revisión de Diseño
 
-**Documentos de Referencia:**
-* **SRS:** *SRS Final*
-* **Figma:** *QAZ - UI Design*
-* **Diccionario de Datos:** *diccionario de datos*
+**Documentos de referencia:**
+* **SRS:** SRS Final.
+* **Figma:** QAZ - UI Design.
+* **Diccionario de datos:** diccionario de datos.
 
 ---
 
-## 1. Diseño de Base de Datos
-*Objetivo: Validar la integridad, consistencia y trazabilidad del modelo de datos frente a los requisitos técnicos y de negocio.*
-
-1.  [ ] **Trazabilidad de Atributos:** Cada tabla y atributo detallado en el **diccionario de datos** corresponde exactamente a un dato definido en el **SRS Final**.
-2.  [ ] **Trazabilidad de Entidades Core:** El modelo de datos tiene trazabilidad funcional entre las entidades *Servicios, Releases, Features,* y *Test Cases*, permitiendo el registro y consulta de sus atributos y relaciones.
-3.  [ ] **Consistencia Técnica:** Los tipos de datos, longitud y relaciones presentes en cada tabla son coherentes con lo especificado en el **diccionario de datos**.
-4.  [ ] **Integridad de Reglas:** Las restricciones de integridad en cada una de las columnas (`NULL`, `UNIQUE`, etc.) están configuradas acorde al cumplimiento de las reglas de negocio del **SRS Final** y la estructura del **diccionario de datos**.
-5.  [ ] **Claridad de Propósito:** Por cada tabla, el propósito y uso de cada uno de los campos es coherente con las definiciones del **diccionario de datos**.
-6.  [ ] **Lógica de Flujo (Integridad Referencial):** Las reglas de eliminación y actualización (`FK constraints`) están implementadas en respuesta a las reglas de negocio, reflejando el comportamiento esperado del flujo establecido en el **SRS Final**.
-7.  [ ] **Validación de Dominios:** Los campos que representan estados o categorías están limitados (vía `CHECK` o `ENUM`) a aceptar únicamente los valores permitidos por sus descripciones en el **SRS Final**.
+## Diseño de Base de Datos
+- [ ] Cada tabla y atributo detallado en el diccionario de datos corresponde a un dato definido en el SRS. 
+- [ ] El modelo de datos tiene trazabilidad entre las entidades Servicios, Releases, Features, y Test Cases, permitiendo el registro y consulta de sus atributos y relaciones. 
+- [ ] Los tipos de datos, longitud y relaciones presentes en cada tabla son coherentes con el diccionario de datos. 
+- [ ] Las restricciones de integridad en cada una de las columnas están configuradas acorde al cumplimiento de las reglas de negocio detalladas en el SRS, siguiendo la estructura de datos establecida en el diccionario de datos. 
+- [ ] Por cada tabla, el propósito de cada uno de los campos es coherente con el diccionario de datos. 
+- [ ] Las reglas de eliminación y actualización entre entidades están implementadas en respuesta a las reglas de negocio, reflejando el comportamiento esperado del flujo establecido en el SRS de la aplicación. 
+- [ ] Los campos que representan estados o categorías están limitados a aceptar valores permitidos por sus descripciones en el SRS. 
 
 ---
 
-## 2. Diseño de Servicios Web (API)
-*Objetivo: Asegurar que los endpoints cumplan con la lógica de negocio, seguridad y documentación técnica requerida.*
-
-1.  [ ] **Mapeo Funcional:** Cada endpoint definido está relacionado directamente con una funcionalidad o caso de uso detallado en el **SRS Final**.
-2.  [ ] **Consistencia de Contratos (JSON):** Cada uno de los objetos JSON coincide apropiadamente con las estructuras definidas en el **diccionario de datos** al cumplir con una funcionalidad del **SRS Final**.
-3.  [ ] **Gestión de Errores HTTP:** El manejo de errores a través de códigos de respuesta HTTP (4xx, 5xx) está alineado a los criterios de aceptación y escenarios alternos en el **SRS Final**.
-4.  [ ] **Control de Acceso:** Los mecanismos de acceso y seguridad cumplen con las reglas de negocio y requisitos funcionales acorde al tipo de usuario (roles) detallado en el **SRS Final**.
-5.  [ ] **Documentación Independiente:** El servicio cuenta con una documentación técnica en **Swagger** que permite a cualquier desarrollador probar métodos de forma independiente y objetiva.
-6.  [ ] **Validación de Estado:** Los endpoints de modificación (POST/PUT/PATCH) validan internamente que los cambios de estado cumplan con las reglas de negocio del **SRS Final** antes de persistir los cambios.
-7.  [ ] **Capacidad de Filtrado:** Los endpoints encargados de obtener colecciones de datos son compatibles con los parámetros de filtrado y búsqueda definidos por los casos de uso en el **SRS Final**.
+## Diseño de Servicios Web
+- [ ] Cada endpoint definido está relacionado directamente con una funcionalidad o caso de uso detallado en el SRS. 
+- [ ] Cada uno de los JSON coincide apropiadamente con las estructuras de datos definidas en el diseño del diccionario de datos al cumplir con una funcionalidad o caso de uso establecido en el SRS. 
+- [ ] El manejo de errores a través de códigos de respuesta HTTP están alineados a los criterios de aceptación en el SRS. 
+- [ ] Los mecanismos de acceso a la aplicación cumplen con las reglas de negocio y requisitos funcionales acorde al tipo de usuario detallado en el SRS. 
+- [ ] El servicio cuenta con una documentación técnica en Swagger que permite a cualquier desarrollador probar métodos de forma independiente. 
+- [ ] Los endpoints que realizan modificaciones en la información de las entidades validan internamente que los cambios de estado cumplan con las reglas de negocio descritas en el SRS, previo a realizar cambios. 
+- [ ] Los endpoints encargados de obtener colecciones de datos deben ser compatibles con los parámetros de filtrado definidos por los casos de uso en el SRS. 
 
 ---
 
-## 3. Diseño de UI (Interfaz de Usuario)
-*Objetivo: Verificar la fidelidad visual, la usabilidad y el cumplimiento de flujos de navegación según el diseño aprobado.*
-
-1.  [ ] **Fidelidad Visual:** El diseño implementado en el Frontend es coherente con el prototipo **QAZ - UI Design** en disposición, colores y componentes de notificación.
-2.  [ ] **Exclusión de Elementos Huérfanos:** No existen elementos en la interfaz que no se reflejen en el **QAZ - UI Design** o que carezcan de una funcionalidad detallada en el **SRS Final**.
-3.  [ ] **Pistas de Contexto (Placeholders):** Los campos de entrada muestran una pista coherente con la descripción del atributo en el **SRS Final** y el formato aceptado en el **diccionario de datos**.
-4.  [ ] **Feedback de Error Adyacente:** Si un campo recibe una entrada inválida, se muestra un mensaje de error visualmente adyacente que describe la causa específica del incumplimiento.
-5.  [ ] **Entradas Obligatorias:** Los campos obligatorios están indicados por un asterisco rojo y restringen el envío de datos siguiendo las reglas de negocio del **SRS Final**.
-6.  [ ] **Trazabilidad de Navegación:** La interfaz implementada permite recorrer los flujos de la aplicación de forma acorde a las rutas y reglas de negocio definidas en el **SRS Final**.
-7.  [ ] **Accesibilidad por Rol:** Los elementos interactivos (botones, menús) habilitan o bloquean su accesibilidad acorde a los permisos del rol del usuario activo detallados en el **SRS Final**.
+## Diseño de UI
+- [ ] El diseño implementado en frontend es coherente con el prototipo de Figma en disposición, colores, y notificaciones. 
+- [ ] No existen elementos de diseño que no se reflejen en el Figma, y que no cuenten con una funcionalidad detallada en el SRS. 
+- [ ] Los campos de entrada muestran una pista coherente con la descripción del atributo detallado en el SRS, y en el formato aceptado por el diccionario de datos. 
+- [ ] Si un campo recibe una entrada inválida, se muestra un mensaje de error adyacente que describe la causa del incumplimiento. 
+- [ ] Los campos de entrada obligatorios están indicados por un asterisco rojo, y restringen datos siguiendo las reglas de negocio indicadas en el SRS. 
+- [ ] La interfaz implementada incluye la navegación del flujo por la aplicación acorde a las reglas de negocio definidas en el SRS. 
+- [ ] Los elementos interactivos se habilitan o bloquean su accesibilidad acorde a los permisos del rol del usuario activo, acorde a los permisos detallados en el SRS.
