@@ -21,9 +21,9 @@
 | **Swagger / OpenAPI** | N/A | Spring Boot | Documentación | Genera documentación interactiva automática para el equipo Frontend. | Requiere mantenimiento constante de las anotaciones en el código. | **SÍ** | Mitiga el riesgo de cuellos de botella en la comunicación técnica entre desarrolladores. |
 | **Redux Toolkit** | JS | React | Gestión de Estado | Centraliza la información de la sesión y los datos de los casos de prueba. | Añade una capa de complejidad técnica al desarrollo del frontend. | **SÍ** | Necesario para manejar la persistencia de datos complejos mientras el usuario navega en el sistema. |
 
-#Checklist
+# Checklist
 
-## 🎯 Instrucciones de Revisión
+## Instrucciones de Revisión
 Para que la revisión sea considerada válida y libre de ambigüedad:
 1. **Evidencia Obligatoria:** Cada fila debe contar con el ID exacto del requisito, caso de uso o regla de negocio del SRS en la columna de trazabilidad.
 2. **Evaluación Binaria:** El cumplimiento es **Sí**, **No** o **N/A** (No Aplica). No se aceptan cumplimientos parciales; si falta un detalle, se marca como "No" y se levanta un ticket de corrección.
@@ -31,9 +31,7 @@ Para que la revisión sea considerada válida y libre de ambigüedad:
 
 ---
 
-## 🗄️ 1. Diseño de Base de Datos (Modelo Relacional / E-R)
-
-Este checklist valida la estructura de persistencia, asegurando que soporte el 100% de la funcionalidad y reglas de datos estipuladas.
+## 1. Diseño de Base de Datos (Modelo Relacional / E-R)
 
 | ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Sección SRS (Evidencia) | Cumple (Sí/No/N/A) | Comentarios / Acción Requerida |
 | :--- | :--- | :--- | :--- | :--- |
@@ -46,9 +44,7 @@ Este checklist valida la estructura de persistencia, asegurando que soporte el 1
 
 ---
 
-## 🔌 2. Diseño de Servicios Web (API / Endpoints)
-
-Este checklist asegura que las interfaces de comunicación backend expongan la lógica de negocio correctamente, manejando todos los escenarios previstos.
+## 2. Diseño de Servicios Web (API / Endpoints)
 
 | ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Caso de Uso (Evidencia) | Cumple (Sí/No/N/A) | Comentarios / Acción Requerida |
 | :--- | :--- | :--- | :--- | :--- |
@@ -61,9 +57,7 @@ Este checklist asegura que las interfaces de comunicación backend expongan la l
 
 ---
 
-## 🖥️ 3. Diseño de Interfaz de Usuario (UI / Prototipos)
-
-Este checklist valida que los mockups y prototipos interactivos permitan al usuario cumplir con sus objetivos, respetando las validaciones y ofreciendo la retroalimentación adecuada.
+## 3. Diseño de Interfaz de Usuario (UI / Prototipos)
 
 | ID | Criterio de Revisión (Objetivo y Medible) | ID Requisito / Escenario (Evidencia) | Cumple (Sí/No/N/A) | Comentarios / Acción Requerida |
 | :--- | :--- | :--- | :--- | :--- |
