@@ -1,6 +1,4 @@
-# Design Review Checklist
-
-Basado en el SRS del sistema de automatización de pruebas.
+# Actividad de aprendizaje 4: Calidad de Software, Revisión de Diseño
 
 ---
 
