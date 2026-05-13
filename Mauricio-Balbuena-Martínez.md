@@ -177,3 +177,34 @@
     <td>Muy útil para desarrollo web completo de forma rápida</td>
   </tr>
 </table>
+
+---
+
+# CHECKLIST DE CALIDAD
+
+### Diseño de Base de Datos
+* [ ] Trazabilidad con el SRS, donde las tablas coinciden con las entidades Releases, Servicios, Features, TestCases y Usuarios.
+* [ ] Restricciones de estado, por ejemplo, Release.Estatus limitado mediante ENUM o CHECK según el Diccionario de Datos.
+* [ ] Restricciones de unicidad mediante UNIQUE en Servicios.Nombre para evitar duplicados.
+* [ ] Integridad referencial con llaves foráneas correctas en la jerarquía Servicio → Feature → TestCase.
+* [ ] Validación de tipos, restringiendo TestCase.Tipo a valores permitidos como funcional, regresión, entre otros.
+* [ ] Seguridad mediante el uso de campos hashPassword definidos como VARCHAR(255) para almacenamiento cifrado.
+* [ ] Inmutabilidad mediante reglas que eviten la edición de Releases después de su creación.
+
+### Diseño de Servicios Web
+* [ ] Cobertura de la WBS mediante endpoints CRUD para todos los módulos definidos en el proyecto.
+* [ ] Validación de reglas de negocio, como asegurar que fechaLanzamiento ≥ fechaCreacion.
+* [ ] Autorización con restricciones de acceso implementadas por roles como Admin, Dev y Read-only.
+* [ ] Estandarización de contratos con nombres en JSON alineados al Diccionario de Datos.
+* [ ] Validación de la lógica de empaquetado para la generación de paquetes de prueba.
+* [ ] Manejo de errores mediante respuestas HTTP estándar como 400, 401 y 403 configuradas en el router del proyecto.
+* [ ] Capacidad de filtrado mediante parámetros de búsqueda por servicio, fechas y etiquetas.
+
+### Diseño de UI
+* [ ] Flujo de navegación alineado completamente con los wireframes y el SRS.
+* [ ] Jerarquía visual que respete el flujo Servicio → Feature → TestCase.
+* [ ] Accesibilidad mediante campos obligatorios marcados y validaciones en tiempo real.
+* [ ] Vistas adaptadas por rol, ocultando acciones de edición a usuarios Read-only.
+* [ ] Consistencia terminológica mediante el uso estricto del glosario Release, Feature y Test Case.
+* [ ] Confirmación de acciones mediante modales de advertencia para eliminaciones o cambios críticos.
+* [ ] Retroalimentación del sistema con mensajes claros de éxito o error después de operaciones de escritura.
