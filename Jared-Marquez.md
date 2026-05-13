@@ -1,39 +1,3 @@
-# Checklist de Diseño del Sistema
-
-## Base de Datos
-
-- [ ] Revisar llaves primarias y foráneas
-- [ ] Verificar almacenamiento seguro de contraseñas mediante hash y buenas prácticas de seguridad
-- [ ] Confirmar relaciones y cardinalidades correctas entre tablas
-- [ ] Mantener nombres claros y consistentes en tablas y campos
-- [ ] Comprobar restricciones como UNIQUE, CHECK y ENUM
-- [ ] Validar tipos de datos y atributos necesarios
-- [ ] Verificar entidades principales: Releases, Servicios, Features, Test Cases, Scripts y Usuarios
-
----
-
-## Servicios Web
-
-- [ ] Revisar manejo de errores y códigos HTTP
-- [ ] Validar DTOs, schemas y campos obligatorios
-- [ ] Confirmar endpoints CRUD para las entidades principales
-- [ ] Comprobar filtros, paginación y rendimiento de consultas
-- [ ] Revisar endpoints de login, reportes y descarga de scripts
-- [ ] Verificar autenticación y permisos por roles
-- [ ] Validar uso correcto de métodos HTTP y rutas REST
-
----
-
-## Interfaz de Usuario
-
-- [ ] Revisar filtros, tablas y exportación de datos
-- [ ] Verificar confirmaciones antes de eliminar información
-- [ ] Mantener consistencia visual y accesibilidad en la interfaz
-- [ ] Confirmar flujo correcto para generación de scripts
-- [ ] Revisar mensajes de error, éxito y validaciones
-- [ ] Verificar navegación clara entre módulos del sistema
-- [ ] Validar formularios y campos obligatorios
-
 <h2>Frontend</h2>
 <table>
     <thead>
@@ -169,3 +133,39 @@
         </tr>
     </tbody>
 </table>
+
+#  Checklist de Diseño del Sistema
+
+## Base de Datos
+
+- [ ] Revisar llaves primarias y foráneas
+- [ ] Verificar almacenamiento seguro de contraseñas mediante hash y buenas prácticas de seguridad
+- [ ] Confirmar relaciones y cardinalidades correctas entre tablas
+- [ ] Mantener nombres claros y consistentes en tablas y campos
+- [ ] Comprobar restricciones como UNIQUE, CHECK y ENUM
+- [ ] Validar tipos de datos y atributos necesarios
+- [ ] Verificar entidades principales: Releases, Servicios, Features, Test Cases, Scripts y Usuarios
+
+---
+
+## Servicios Web
+
+- [ ] Revisar manejo de errores y códigos HTTP
+- [ ] Validar DTOs, schemas y campos obligatorios
+- [ ] Confirmar endpoints CRUD para las entidades principales
+- [ ] Comprobar filtros, paginación y rendimiento de consultas
+- [ ] Revisar endpoints de login, reportes y descarga de scripts
+- [ ] Verificar autenticación y permisos por roles
+- [ ] Validar uso correcto de métodos HTTP y rutas REST
+
+---
+
+## Interfaz de Usuario
+
+- [ ] Revisar filtros, tablas y exportación de datos
+- [ ] Verificar confirmaciones antes de eliminar información
+- [ ] Mantener consistencia visual y accesibilidad en la interfaz
+- [ ] Confirmar flujo correcto para generación de scripts
+- [ ] Revisar mensajes de error, éxito y validaciones
+- [ ] Verificar navegación clara entre módulos del sistema
+- [ ] Validar formularios y campos obligatorios
