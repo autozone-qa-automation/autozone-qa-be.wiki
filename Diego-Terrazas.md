@@ -7,7 +7,7 @@
 - Validar trazabilidad entre entidades y requerimientos del SRS.
 - Verificar relaciones Release → Servicio → Feature → Test Case.
 - Confirmar integridad referencial mediante llaves foráneas.
-- Validar unicidad de nombres de Servicios y Features.
+- Validar nombres de Servicios y Features.
 - Revisar restricciones de edición y estados de Release.
 - Confirmar soporte para reportes, tags y generación de scripts.
 - Verificar normalización y escalabilidad del modelo de datos.
@@ -34,7 +34,6 @@
 - Validar formularios y mensajes de error para campos obligatorios.
 - Confirmar soporte para búsqueda, filtros y navegación.
 - Revisar mensajes de confirmación para crear, editar y eliminar elementos.
-- Verificar compatibilidad con navegadores definidos en los RNF.
 
 
 # Tecnologías Frontend y Backend
