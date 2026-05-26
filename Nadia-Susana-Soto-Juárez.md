@@ -2,7 +2,7 @@
 
 ---
 
-## Código Alineado con el Diseño
+## 1. Código Alineado con el Diseño
 
 - [ ] Los controladores (`@RestController`) únicamente reciben peticiones HTTP y delegan la lógica al Service.
 - [ ] Las entidades (`@Entity`) no se exponen directamente al cliente; siempre se usan DTOs (Request y Response).
