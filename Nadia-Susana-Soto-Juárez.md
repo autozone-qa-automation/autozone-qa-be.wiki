@@ -1,3 +1,78 @@
+# Checklist de Revisión de Código
+## Proyecto: Plataforma de Automatización de Pruebas
+
+---
+
+# 1. Código Alineado con el Diseño
+
+- [ ] Los controladores (`@RestController`) únicamente reciben peticiones HTTP y delegan la lógica al Service.
+- [ ] Las entidades (`@Entity`) no se exponen directamente al cliente; siempre se usan DTOs (Request y Response).
+- [ ] El flujo de capas respeta la arquitectura definida:  
+      `Controller → Service → Repository → Mapper`.
+- [ ] Cada clase cumple una única responsabilidad según la estructura del proyecto.
+- [ ] El frontend respeta el flujo:  
+      `Component → Hook → Service → ApiService → Axios`.
+
+---
+
+# 2. Seguimiento de Estándares de Codificación
+
+- [ ] El código sigue el formato definido por Spotless y Google Java Format.
+- [ ] Los nombres de clases, métodos y variables son descriptivos y siguen convenciones (`camelCase`, `PascalCase`).
+- [ ] No existen métodos excesivamente largos o duplicación innecesaria de código.
+- [ ] Los imports, indentación y organización del código son consistentes en todo el proyecto.
+- [ ] Los archivos y carpetas respetan la estructura definida en la arquitectura del proyecto.
+
+---
+
+# 3. Código Comentado (Javadoc, JSDoc, Swagger, etc.)
+
+- [ ] Las interfaces `*Service.java` cuentan con documentación Javadoc completa (`@param`, `@return`, `@throws`).
+- [ ] Los endpoints REST están documentados correctamente en Swagger/OpenAPI.
+- [ ] Los métodos complejos o queries personalizados (`@Query`) tienen comentarios claros sobre su funcionamiento.
+- [ ] Los comentarios explican lógica importante y no repiten información obvia.
+- [ ] No existen comentarios desactualizados, ambiguos o contradictorios.
+
+---
+
+# 4. Baja Complejidad Ciclomática
+
+- [ ] Los métodos no contienen múltiples niveles de anidación (`if`, `for`, `switch`) innecesarios.
+- [ ] La lógica compleja está dividida en métodos pequeños y reutilizables.
+- [ ] Cada método realiza una única tarea específica.
+- [ ] Los controladores y hooks mantienen lógica simple y delegan responsabilidades.
+- [ ] Se evita duplicar lógica mediante utilidades, helpers o servicios reutilizables.
+
+---
+
+# 5. No Exposición de Datos Sensibles
+
+- [ ] Las credenciales, tokens y contraseñas no están hardcodeadas en el código fuente.
+- [ ] La información sensible se maneja mediante variables de entorno (`.env`).
+- [ ] Las respuestas API no exponen datos internos innecesarios del sistema.
+- [ ] Los mensajes de error no muestran stack traces ni detalles internos al usuario.
+- [ ] Las contraseñas y credenciales se almacenan utilizando mecanismos seguros de hash.
+
+---
+
+# 6. Uso Adecuado de Niveles de Logs
+
+- [ ] Los logs utilizan correctamente niveles (`INFO`, `WARN`, `ERROR`, `DEBUG`).
+- [ ] Los errores críticos registran suficiente contexto para facilitar debugging.
+- [ ] No se registran datos sensibles como tokens, contraseñas o información privada.
+- [ ] Los logs temporales de desarrollo o debugging fueron eliminados antes del merge.
+- [ ] Los mensajes de logs son claros, descriptivos y fáciles de interpretar.
+
+---
+
+# 7. Cobertura de Pruebas Unitarias
+
+- [ ] Cada endpoint cuenta con pruebas de caso exitoso (happy path).
+- [ ] Se prueban escenarios de error como `404`, `400` y entradas inválidas.
+- [ ] Los controladores utilizan correctamente `@WebMvcTest` y `@MockitoBean`.
+- [ ] Los servicios cuentan con pruebas para reglas de negocio y excepciones.
+- [ ] El frontend incluye pruebas para hooks, componentes y manejo de estados (`loading`, `error`, `success`).
+
 # Checklist de diseño
 
 ## Diseño de Base de Datos
