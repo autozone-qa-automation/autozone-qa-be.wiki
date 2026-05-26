@@ -186,8 +186,21 @@ Este documento contiene la lista de verificación (checklist) formal utilizada p
 
 ---
 
+## 8. Cobertura de Casos Especiales y Robustez (SPC)
+*Sección crítica para mitigar fallos en condiciones extremas, asincronía, concurrencia y límites operativos.*
+
+| ID | Criterio de Aceptación | Estado (P/F/NA) | Observaciones |
+|:---|:---|:---:|:---|
+| **SPC.1** | **Manejo de Valores Nulos/Vacíos:** ¿El código valida explícitamente la presencia de objetos nulos (`null`), colecciones vacías o cadenas en blanco (`""`) antes de operar con ellos para prevenir excepciones como `NullPointerException`? | [ ] | |
+| **SPC.2** | **Condiciones Extremanas y de Borde (Edge Cases):** ¿Los algoritmos e iteraciones validan correctamente los límites lógicos superior e inferior (ej. índices `0`, tamaños máximos de arreglos, desbordamiento numérico o *overflow*)? | [ ] | |
+| **SPC.3** | **Concurrencia y Asincronía:** ¿En los bloques de código asíncronos (`async/await`, promesas, hilos), se manejan adecuadamente los estados de carrera (*race conditions*), bloqueos mutuos (*deadlocks*) y la correcta liberación de subprocesos? | [ ] | |
+| **SPC.4** | **Liberación de Recursos:** ¿Se garantiza el cierre automático o explícito de conexiones a bases de datos, descriptores de archivos, sockets y flujos de memoria (`Streams`) incluso cuando ocurren excepciones, utilizando estructuras como `try-with-resources` o bloques `finally`? | [ ] | |
+| **SPC.5** | **Políticas de Reintento y Timeouts:** ¿Las llamadas externas a microservicios o APIs de terceros cuentan con límites de tiempo de espera (*timeouts*) y políticas adaptativas de reintento (*backoff*) configuradas explícitamente para evitar congelar el sistema? | [ ] | |
+| **SPC.6** | **Manejo de Carga Elevada (Idempotencia):** ¿Los endpoints que realizan mutaciones críticas en el estado de la aplicación (como transacciones o inserciones en la BD) implementan mecanismos de idempotencia o validación de duplicados ante peticiones repetidas? | [ ] | |
+
+---
+
 ## Notas de Revisión y Criterios de Aprobación
 * **P:** Pasa (Cumple el criterio).
 * **F:** Falla (Requiere corrección inmediata antes del Merge).
 * **NA:** No Aplica.
-
