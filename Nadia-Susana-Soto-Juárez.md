@@ -2,7 +2,7 @@
 
 ---
 
-# 1. Código Alineado con el Diseño
+## 1. Código Alineado con el Diseño
 
 - [ ] Los controladores (`@RestController`) únicamente reciben peticiones HTTP y delegan la lógica al Service.
 - [ ] Las entidades (`@Entity`) no se exponen directamente al cliente; siempre se usan DTOs (Request y Response).
@@ -14,7 +14,7 @@
 
 ---
 
-# 2. Seguimiento de Estándares de Codificación
+## 2. Seguimiento de Estándares de Codificación
 
 - [ ] El código sigue el formato definido por Spotless y Google Java Format.
 - [ ] Los nombres de clases, métodos y variables son descriptivos y siguen convenciones (`camelCase`, `PascalCase`).
@@ -24,7 +24,7 @@
 
 ---
 
-# 3. Código Comentado (Javadoc, JSDoc, Swagger, etc.)
+## 3. Código Comentado (Javadoc, JSDoc, Swagger, etc.)
 
 - [ ] Las interfaces `*Service.java` cuentan con documentación Javadoc completa (`@param`, `@return`, `@throws`).
 - [ ] Los endpoints REST están documentados correctamente en Swagger/OpenAPI.
@@ -34,7 +34,7 @@
 
 ---
 
-# 4. Baja Complejidad Ciclomática
+## 4. Baja Complejidad Ciclomática
 
 - [ ] Los métodos no contienen múltiples niveles de anidación (`if`, `for`, `switch`) innecesarios.
 - [ ] La lógica compleja está dividida en métodos pequeños y reutilizables.
@@ -44,7 +44,7 @@
 
 ---
 
-# 5. No Exposición de Datos Sensibles
+## 5. No Exposición de Datos Sensibles
 
 - [ ] Las credenciales, tokens y contraseñas no están hardcodeadas en el código fuente.
 - [ ] La información sensible se maneja mediante variables de entorno (`.env`).
@@ -54,7 +54,7 @@
 
 ---
 
-# 6. Uso Adecuado de Niveles de Logs
+## 6. Uso Adecuado de Niveles de Logs
 
 - [ ] Los logs utilizan correctamente niveles (`INFO`, `WARN`, `ERROR`, `DEBUG`).
 - [ ] Los errores críticos registran suficiente contexto para facilitar debugging.
@@ -64,7 +64,7 @@
 
 ---
 
-# 7. Cobertura de Pruebas Unitarias
+## 7. Cobertura de Pruebas Unitarias
 
 - [ ] Cada endpoint cuenta con pruebas de caso exitoso (happy path).
 - [ ] Se prueban escenarios de error como `404`, `400` y entradas inválidas.
