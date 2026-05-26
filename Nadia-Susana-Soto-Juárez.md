@@ -1,5 +1,4 @@
 # Checklist de Revisión de Código
-## Proyecto: Plataforma de Automatización de Pruebas
 
 ---
 
